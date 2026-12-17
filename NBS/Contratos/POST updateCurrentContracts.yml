@@ -4,7 +4,7 @@ info:
   seq: 1
 http:
   method: POST
-  url: '{{baseUrl}}/v1/Nbs/updateCurrentContracts'
+  url: '{{baseUrl}}/v1/Nbs/updateCurrentContractss'
   auth:
     type: bearer
     token: '{{token}}'
