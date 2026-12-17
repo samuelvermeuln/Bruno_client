@@ -10,8 +10,8 @@ collections:
     path: "Dukar"
   - name: "GodriveAPI"
     path: "GodriveAPI"
-  - name: "Sample API Collection"
-    path: "Sample API Collection"
+  - name: "NBS"
+    path: "NBS"
 
 specs:
 

@@ -5,7 +5,7 @@ Este repositório contém o workspace Bruno e suas collections:
 - `Cielo`
 - `Dukar`
 - `GodriveAPI`
-- `Sample API Collection` (collection existente no repositório remoto)
+- `NBS`
 
 ## Abrir no Bruno
 
