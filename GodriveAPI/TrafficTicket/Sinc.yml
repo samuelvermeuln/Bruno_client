@@ -1,0 +1,139 @@
+info:
+  name: Sinc
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/Sync"
+  body:
+    type: json
+    data: "[\r
+
+      \    {\r
+
+      \        \"TrafficTicketID\": 0,\r
+
+      \        \"LicensePlate\": \"RBD8G53\",\r
+
+      \        \"Renavam\": \"{{renavam}}\",\r
+
+      \        \"LimitDateForDriverPresentation\": null,\r
+
+      \        \"InfractionDateAndTime\": \"2021-11-25T15:52:00\",\r
+
+      \        \"Ait\": \"VT015TESTE\",\r
+
+      \        \"AgencyID\": \"257050\",\r
+
+      \        \"ExpirationDate\": \"2022-04-11T00:00:00\",\r
+
+      \        \"SupplierDateNotified\": null,\r
+
+      \        \"DateIndication\": null,\r
+
+      \        \"Situation\": \"IMPOSICAO\",\r
+
+      \        \"Address\": \"R PROF ALMEIDA COUSIN 2-144\",\r
+
+      \        \"City\": \"VITORIA\",\r
+
+      \        \"State\": \"ES\",\r
+
+      \        \"InfractionID\": \"55412\",\r
+
+      \        \"CtbArticle\": null,\r
+
+      \        \"Reason\": null,\r
+
+      \        \"InfractionDescription\": \"ESTACIONAR EM DESACORDO COM A REGULAMENTACAO - ESTACIONAMENTO ROTATIVO\",\r
+
+      \        \"Value\": 195.23,\r
+
+      \        \"SupplierValue\": 0,\r
+
+      \        \"BilletBarCode\": null,\r
+
+      \        \"BilletExpirationDate\": null,\r
+
+      \        \"ImageQuantity\": 0,\r
+
+      \        \"Register\": \"2022-02-24T00:00:00Z\",\r
+
+      \        \"UpdateDateTime\": \"2022-02-24T00:00:00Z\",\r
+
+      \        \"Points\": 5,\r
+
+      \        \"SelfSupportingOrgan\": \"PREF. DE: ES - VITORIA\",\r
+
+      \        \"CPFIndication\": null,\r
+
+      \        \"Car\": null,\r
+
+      \        \"ContractId\": \"0D4753A3-52B1-4576-8C80-18F30F53A59E\",\r
+
+      \        \"SupplierPaymentDate\": null,\r
+
+      \        \"Status\": 0,\r
+
+      \        \"DriverIndication\": false,\r
+
+      \        \"NotificationStatus\": false,\r
+
+      \        \"PaymentStatus\": 0,\r
+
+      \        \"PayableStatus\": 0,\r
+
+      \        \"TrackingStatus\": 0,\r
+
+      \        \"History\": null,\r
+
+      \        \"Images\": null,\r
+
+      \        \"Notified\": null,\r
+
+      \        \"SentToPayable\": null,\r
+
+      \        \"IndicationLess\": false,\r
+
+      \        \"Customer\": null,\r
+
+      \        \"Leasing\": null,\r
+
+      \        \"IsDriverIndicated\": false,\r
+
+      \        \"ValueReceived\": null,\r
+
+      \        \"SeparatePayment\": null,\r
+
+      \        \"CanPay\": false,\r
+
+      \        \"PaymentLink\": null,\r
+
+      \        \"CustumerMadeIdentification\": false,\r
+
+      \        \"Payment\": null,\r
+
+      \        \"Driver\": null,\r
+
+      \        \"MainConductor\": null,\r
+
+      \        \"Id\": null,\r
+
+      \        \"Active\": null,\r
+
+      \        \"CreatedDate\": null,\r
+
+      \        \"LastUpdate\": null\r
+
+      \    }\r
+
+      ]"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,69 @@
+info:
+  name: CreateOrUpdate
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"active\": true,\r
+
+      \    \"title\": \"Etios com invalidez por morte\",\r
+
+      \    \"version\": 1,\r
+
+      \    \"totalFranchiseValue\": 1000.51,\r
+
+      \    \"carModel\": {\r
+
+      \        \"id\": \"E22786E9-AFCF-4D5F-99BE-65BB4E15C79C\"\r
+
+      \    },\r
+
+      \    \"coverages\": [\r
+
+      \         {\r
+
+      \            \"title\": \"INVALIDEZ POR MORTE 24\",\r
+
+      \            \"version\": 1,\r
+
+      \            \"description\": \"APENAS UMA DESCRIÇÃO PARA TESTE 24 mais tu e gay é\",\r
+
+      \            \"isPublic\": true,\r
+
+      \            \"franchiseValue\": 0,\r
+
+      \            \"maxIndemnity\": 12,\r
+
+      \            \"isExempt\": true,\r
+
+      \            \"id\": \"8f803802-b698-4813-ad1a-8c694628811d\",\r
+
+      \            \"active\": true,\r
+
+      \            \"createdDate\": \"2021-10-14T16:34:05\",\r
+
+      \            \"lastUpdate\": \"2021-10-21T18:10:29\"\r
+
+      \        }\r
+
+      \    ]\r
+
+      }"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,5321 @@
+info:
+  name: Migration2
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/migrationOfFinishCarReviews"
+  body:
+    type: json
+    data: "[\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0193177\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2246969\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0195031\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0193168\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0193156\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0194867\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0193894\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0193209\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0195101\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0439972\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0193204\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0193049\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2246551\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT5L2249524\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2247065\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2246592\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT2L2246953\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT3L2246444\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0196194\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BTXL2249504\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT3L2249490\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2252545\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT1L2252405\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2249497\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0196778\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0194217\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0196289\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0196303\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0194229\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2252415\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT2L2252400\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2252555\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0194302\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32L5029446\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0196787\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196774\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT1L2254235\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0196781\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F39L5029444\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0197337\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0196296\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197833\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197244\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197468\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0440992\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197443\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0197322\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F36L5029532\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197142\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197511\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197610\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197298\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0197434\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197423\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197163\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F3XL8083408\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F33L5029553\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0198095\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0199054\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-31T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197348\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196841\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0197165\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F37L8084063\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0197226\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0197242\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197352\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0197015\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197155\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0198746\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197167\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197249\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0197143\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197308\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F39L8083707\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0198656\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0198049\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34L8085459\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BTXL2255058\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197252\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0197246\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0198369\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0196882\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F34L8085235\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0197399\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT2L2257029\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197721\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0197232\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0197193\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197198\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197236\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0198405\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F39L8094710\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0196930\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197304\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197233\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0197405\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0197871\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F3XL8083747\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196581\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0198104\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196712\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197173\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196998\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197820\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0198086\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197235\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197303\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0197293\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0196804\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0198200\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0198265\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197079\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197562\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7L2021567\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-04-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197489\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197216\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197295\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0198163\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0198121\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0198218\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0196526\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0198196\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0196448\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197362\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0197386\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0196729\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0196995\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197903\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0196619\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0198142\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197401\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197447\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0197360\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0197856\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197213\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0196764\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0197368\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0197679\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F31L8094796\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0197927\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197981\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0196566\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0196838\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197951\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0196442\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F37L8094964\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0197494\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F33L8094802\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F34L8094260\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F35L8094588\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F32L8094032\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0197724\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0197425\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0196568\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197476\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197301\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE3M2027108\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F35L8094249\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34L8094761\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0197442\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0197194\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2255350\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BTXL2255299\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0202254\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-17T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2256977\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2257044\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F32L8085198\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-11T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0197200\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0202270\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-17T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2028351\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-04-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2257141\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2257311\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-02-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0202301\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-17T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0202320\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-17T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BTXL2257246\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-02-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F32L8094225\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0202377\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0202314\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-17T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0201282\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0201288\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34L8095957\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0201439\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0197451\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197461\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0197641\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0198156\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0197590\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-19T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F3XL8094733\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2258521\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8L2025756\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F39L8094318\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-03-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT4L0201380\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT1L0201658\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0201408\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0201688\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34L8094744\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F39L8094996\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0201376\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0201360\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT5L0201128\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT2L0201250\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT3L0201287\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F36L8094745\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT7L0201292\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"JTDKB3FU6J3588033\",\r
+
+      \        \"FactoryReceiptDate\": \"2018-04-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2259135\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2050126\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-04T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0442106\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0442178\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0437872\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437815\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0441603\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0441538\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0441679\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE2K0197573\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE3K0196030\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE3K0197601\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE0K0197569\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE0K0197605\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE1K0197595\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE8K0197545\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE3K0195413\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE3K0197615\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE4K0197588\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE9K0197621\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE6K0197625\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE9K0197618\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE5K0197616\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE7K0198069\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE2K0198027\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE4K0198028\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE6K0198015\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0438484\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE6K0198032\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBL3HE9K0197599\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0438454\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0438452\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0438434\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0437844\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0442172\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437417\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0437858\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0442028\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0438458\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0437870\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0437876\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0437737\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437627\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0438045\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0442062\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0442160\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-10-04T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0437786\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0442068\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0441885\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0437845\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0437754\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0437821\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0437947\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0442154\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0437836\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0437859\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0442060\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437877\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437944\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0442207\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0437422\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0441398\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437773\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0441440\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437868\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0441810\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437488\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437491\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437782\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0437659\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0437866\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0441629\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0437887\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0437890\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0442164\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437492\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0437419\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0441350\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0441461\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0438109\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0437832\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0437838\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0441386\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0442120\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437847\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0441552\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-27T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0438157\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0441592\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0438166\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0438474\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0442216\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0438421\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437840\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437854\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0437788\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437654\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437878\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440435\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0439374\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0440424\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0440405\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0440458\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0440478\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440456\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440392\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440403\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0440431\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0440427\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0438994\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0440407\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0439381\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0440419\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0439370\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440451\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440371\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0439259\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0439390\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0439409\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-25T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0440401\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440389\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0440357\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0439343\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0440474\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440449\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0440429\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0440412\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0440463\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0439383\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0440891\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440001\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0445637\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440421\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0441081\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0440216\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0439993\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0440914\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0445915\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0445914\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0440004\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0445993\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0440214\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0441089\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440000\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0441060\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0440985\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0446304\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0440140\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0440152\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0446313\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0440170\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440148\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0446316\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0440204\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0441087\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0446208\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440272\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0446296\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0446308\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-01-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0441078\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0441076\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0441074\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0441071\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0441057\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0439995\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0439988\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0445918\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0445928\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440983\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440988\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0441005\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0441003\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0440994\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0445919\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0445921\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0445924\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0445929\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0445623\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440998\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0439283\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0440414\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0440465\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440358\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0439132\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437962\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0441085\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0441083\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0439982\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0440127\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0439940\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0440005\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0437810\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0441588\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0437677\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0441566\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE3K0441583\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0437664\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0437826\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0441617\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437837\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0437668\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0437812\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-08-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0438486\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE5K0441682\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0437679\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0437800\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0441675\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437661\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0437787\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE0K0438091\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0438083\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE1K0441548\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE2K0438139\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE4K0438093\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE6K0438130\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0438100\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE7K0441540\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE8K0438128\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HE9K0438137\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0438132\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-12-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBD3HEXK0441578\",\r
+
+      \        \"FactoryReceiptDate\": \"2019-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2257324\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-02-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT6L2258488\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2258470\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT2L2258455\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2258452\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2258265\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT2L2258276\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BTXL2258283\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2258301\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2258315\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258327\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT5L2258319\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2258251\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2258483\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT5L2258465\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2258422\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2258339\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT3L2258271\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258571\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2258547\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258554\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT5L2258658\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2258601\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2258693\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT5L2258675\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT1L2258642\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258649\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT3L2258609\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258716\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2258637\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT4L2258618\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT7L2258161\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-08-03T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT8L2259819\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT0L2259930\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB29BT9L2259750\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-05-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT9L0201164\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0201270\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT8L0201463\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0201092\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BTXL0201660\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT6L0201221\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK29BT0L0201232\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-07-02T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F30M8118121\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F37M8117984\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F38M8117945\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F30M8117910\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F34M8117876\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F3XM8118174\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F33M8118100\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F36M8118155\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F3XM8118126\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F31M8118015\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F3XM8117915\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F35M8117868\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F39M8117890\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F36M8119144\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F31M8118323\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F35M8120026\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F38M8119663\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE5M2045660\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4M2045651\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2045635\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2M2045681\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045444\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE1M2045168\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045127\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4M2045133\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2044971\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045112\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045024\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045385\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045466\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045502\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045479\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2045473\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045449\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045461\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2M2045423\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE0M2045369\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8M2045359\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045340\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8M2045300\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4M2045374\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045363\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE5M2045416\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8M2042641\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2M2045440\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9M2045421\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE1M2045428\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4M2045150\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE0M2045405\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4M2045391\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045394\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE3M2045379\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045160\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE0M2045372\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045062\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2045069\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE0M2045078\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2M2045017\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045059\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2045053\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7M2045028\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8M2045099\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2045084\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXM2043256\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-11-20T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F31M8121397\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F38M8121347\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F38M8122563\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F31M8123666\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRBC9F37M8123655\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-01-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6M2042184\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-12-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2M2042232\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-12-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8M2042199\",\r
+
+      \        \"FactoryReceiptDate\": \"2020-12-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F39N8150907\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F3XN8150642\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3CD8M1669072\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG1N0014670\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0014593\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG2N0014726\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG1N0014734\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG4N0609269\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0014683\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-14T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG6N0013661\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-13T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0014677\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-14T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG1N0014720\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-14T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG1N0014751\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0014554\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-12T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0014473\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-12T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0014447\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-12T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG6N0608270\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F31N5036018\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F36N5036015\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32N5036013\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F30N5036012\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F36N5035933\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F30N5036009\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F37N5036007\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F35N5036023\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F38N5036002\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F33N5036005\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F31N5036004\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F34N5036014\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F34N5036000\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F36N5035995\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG7N0608147\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG7N0608181\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAGXN0608255\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0013427\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG5N0013425\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG6N0013420\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-08T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAGXN0607848\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-05T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG1N0608161\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32N5035993\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE0N2074632\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9N2074578\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE8N2074586\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE9N2074600\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4N2073807\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4N2073953\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE2N2074292\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXN2074573\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE5N2074514\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE4N2074603\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-08-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE6N2073730\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BE7N2073557\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-26T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32N5035976\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F38N5035979\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F30N5035930\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0012282\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG8N0012169\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG2N0012250\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG5N0012274\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0012133\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG8N0012107\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG8N0012074\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F38N8149473\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-18T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRB33BEXN2070751\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-28T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0012301\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG3N0012306\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG7N0608391\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0009829\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG6N0011974\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG0N0011985\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG8N0608481\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG6N0608284\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG9N0608246\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0003615\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-05-27T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG6N0012008\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG6N0012042\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG2N0012054\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0012021\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG7N0012003\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG4N0608185\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG2N0608167\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG8N0608173\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-16T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0012097\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0012122\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG9N0011998\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F35N5035969\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F36N5035978\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F30N5035975\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F39N5035974\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32N5035962\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F33N5035985\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F3XN5036020\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F35N5035972\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F38N5035996\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F34N5035994\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F3XN5036003\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F39N5035957\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F31N5035953\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F32N5035945\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34N8151303\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F34N8151415\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F30N8151332\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F33N8151390\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-06T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F39N5035991\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG1N0608063\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3CDXM1667940\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3CD4M1668162\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3CDXM1669445\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0012321\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG5N0012260\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG4N0011682\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG3N0012127\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0012139\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-30T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKA9F3XN5035918\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-24T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG5N0012128\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKYAAG0N0608121\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-01T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F37N8151196\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-06T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F30N8151184\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-09T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRKC9F39N8151149\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-06T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3FS2M0297566\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"8AJBA3FS5M0297447\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-06-29T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAG5N0012310\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"Chassis\": \"9BRK3AAGXN0012254\",\r
+
+      \        \"FactoryReceiptDate\": \"2021-07-15T00:00:00\"\r
+
+      \    }\r
+
+      ]"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

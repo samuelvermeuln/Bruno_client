@@ -1,0 +1,19 @@
+info:
+  name: https://hmlapp-meugodrive.aguiabranca.com.br/api/v1/trafficTicket/Drivers/qrl9i19/2020-02-23T12:28:00Z
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: https://hmlapp-meugodrive.aguiabranca.com.br/api/v1/trafficTicket/Drivers/qrl9i19/2020-02-23T12:28:00Z
+  headers:
+    - name: token
+      value: zND8Wq6rgrULnKuhfQ3EhsGjTJhO6om7aE3wZ0l3RIU+UWhNcViS1q1HqYl/UMQV1bOOeFZY9u04snoP3pfkBU/t7NQz8Ab+wds/e19KWs3kFp1oWXIVgE7n482+x+USUhA/esoXTIsdX440KnottEUgPLS+xXSKNCnBDheANt6zKLjMC15xjKX2dX8Igc+q8ewUepaGSzccdQbm5zgFEyyVCA1U750ZhjIs1uYnoJTvivkViS/nwnolSC6VcnYxeCu2fY3CGD0p4eg+OxdWlw==
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

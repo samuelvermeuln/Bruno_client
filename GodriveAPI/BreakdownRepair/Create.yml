@@ -1,0 +1,127 @@
+info:
+  name: Create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"value\": 100.24,\r
+
+      \    \"Description\": \"Veiculo já foi batido\",\r
+
+      \    \"ReviewCode\": \"Código de revisão\",\r
+
+      \    \"DocumentId\": \"55877386-fa63-48bc-96e0-9f6c4f16fa1d\",\r
+
+      \    \"CarId\": \"F9E752C5-063E-4C99-9526-BA1C00665A07\",\r
+
+      \    \"ContractId\": \"26447DAC-9BE1-4F82-82F3-418B4145EAA2\"\r
+
+      }"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: Create
+    request:
+      url: "{{Url}}/{{route}}"
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \    \"value\": 100.24,\r
+
+          \    \"Description\": \"Veiculo já foi batido\",\r
+
+          \    \"ReviewCode\": \"Código de revisão\",\r
+
+          \    \"DocumentId\": \"55877386-fa63-48bc-96e0-9f6c4f16fa1d\",\r
+
+          \    \"CarId\": \"F9E752C5-063E-4C99-9526-BA1C00665A07\",\r
+
+          \    \"ContractId\": \"26447DAC-9BE1-4F82-82F3-418B4145EAA2\"\r
+
+          }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Content-Type
+          value: application/json; charset=utf-8
+        - name: Server
+          value: Microsoft-IIS/10.0
+        - name: Date
+          value: Mon, 13 Dec 2021 13:11:52 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "value": 100.24,
+              "description": "Veiculo já foi batido",
+              "reviewCode": "Código de revisão",
+              "documentId": "55877386-fa63-48bc-96e0-9f6c4f16fa1d",
+              "status": 2,
+              "id": "efa4ff44-9092-4720-adce-467b58904824"
+          }
+  - name: Create
+    request:
+      url: "{{Url}}/{{controller}}"
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \    \"value\": 100.24,\r
+
+          \    \"Description\": \"Veiculo já foi batido\",\r
+
+          \    \"ReviewCode\": \"Código de revisão\",\r
+
+          \    \"DocumentId\": \"55877386-fa63-48bc-96e0-9f6c4f16fa1d\",\r
+
+          \    \"CarId\": \"F9E752C5-063E-4C99-9526-BA1C00665A07\",\r
+
+          \    \"ContractId\": \"26447DAC-9BE1-4F82-82F3-418B4145EAA2\"\r
+
+          }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Content-Type
+          value: application/json; charset=utf-8
+        - name: Server
+          value: Microsoft-IIS/10.0
+        - name: Date
+          value: Mon, 13 Dec 2021 13:12:42 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "value": 100.24,
+              "description": "Veiculo já foi batido",
+              "reviewCode": "Código de revisão",
+              "documentId": "55877386-fa63-48bc-96e0-9f6c4f16fa1d",
+              "status": 2,
+              "id": "b951ecd8-9b05-46eb-ba39-42d99fbb4bb9"
+          }

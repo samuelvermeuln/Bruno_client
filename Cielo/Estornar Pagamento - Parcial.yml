@@ -1,0 +1,30 @@
+info:
+  name: Estornar Pagamento - Parcial
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/sales/997d0fc4-4cd8-449c-9c62-4062af648e82/void?amount=49000
+  headers:
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: Content-Type
+      value: text/json
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+  params:
+    - name: amount
+      value: "49000"
+      type: query
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

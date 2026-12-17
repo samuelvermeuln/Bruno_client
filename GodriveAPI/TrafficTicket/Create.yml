@@ -1,0 +1,31 @@
+info:
+  name: Create
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/exempt"
+  body:
+    type: json
+    data: "[\r
+
+      \    \"d2cba436-0f9d-4c14-b9d2-5b5fa869163b\",\r
+
+      \    \"c662f164-712b-4b05-aec1-746e94d5254d\",\r
+
+      \    \"17d9b0a1-a2c7-492c-9438-82969b7eb675\"\r
+
+      ]"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

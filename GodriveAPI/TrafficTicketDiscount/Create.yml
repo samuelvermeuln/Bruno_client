@@ -1,0 +1,33 @@
+info:
+  name: Create
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"discount\": 10,\r
+
+      \    \"Customer\": {\r
+
+      \        \"id\": \"8AC3FE3E-E395-4656-BBF7-CC3F331E8791\"\r
+
+      \    }\r
+
+      }"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

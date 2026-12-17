@@ -1,0 +1,937 @@
+info:
+  name: SellCars
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/sellCars"
+  body:
+    type: json
+    data: "[\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT1L0196283\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60021,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT1L0197322\",\r
+
+      \        \"SoldAt\": \"2021-05-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 61854,\r
+
+      \        \"FipeValueOnSale\": 58352\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT9L0196466\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59900,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT9L0196385\",\r
+
+      \        \"SoldAt\": \"2021-08-03T00:00:00Z\",\r
+
+      \        \"SalePrice\": 58928,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0196751\",\r
+
+      \        \"SoldAt\": \"2021-08-03T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0197429\",\r
+
+      \        \"SoldAt\": \"2021-08-24T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0197364\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60200,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0197655\",\r
+
+      \        \"SoldAt\": \"2021-07-27T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59671,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F32L8094726\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 70000,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT1L0202423\",\r
+
+      \        \"SoldAt\": \"2021-08-26T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60660,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BTXL0201268\",\r
+
+      \        \"SoldAt\": \"2021-08-13T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59920,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BTXL0196895\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59963,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT4L0201685\",\r
+
+      \        \"SoldAt\": \"2021-08-10T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT0L2258793\",\r
+
+      \        \"SoldAt\": \"2021-08-13T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59796,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0202183\",\r
+
+      \        \"SoldAt\": \"2021-08-13T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60363,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT3L0201354\",\r
+
+      \        \"SoldAt\": \"2021-08-20T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60263,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT1L2258799\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60600,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F37L8094396\",\r
+
+      \        \"SoldAt\": \"2021-08-24T00:00:00Z\",\r
+
+      \        \"SalePrice\": 70970,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BTXL0202176\",\r
+
+      \        \"SoldAt\": \"2021-08-11T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60363,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0201468\",\r
+
+      \        \"SoldAt\": \"2021-08-23T00:00:00Z\",\r
+
+      \        \"SalePrice\": 62609,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0201308\",\r
+
+      \        \"SoldAt\": \"2021-08-10T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0202121\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0201381\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 58471,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT2L2258679\",\r
+
+      \        \"SoldAt\": \"2021-07-27T00:00:00Z\",\r
+
+      \        \"SalePrice\": 55000,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT2L0201667\",\r
+
+      \        \"SoldAt\": \"2021-08-03T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60271,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0201705\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59000,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRBC9F38L8100688\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 70000,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT0L0201313\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59963,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BTXL0201545\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60270,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F34L8097160\",\r
+
+      \        \"SoldAt\": \"2021-07-30T00:00:00Z\",\r
+
+      \        \"SalePrice\": 69426,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BTXL2258834\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59996,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT0L0201179\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59983,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRBC9F34L8100476\",\r
+
+      \        \"SoldAt\": \"2021-08-20T00:00:00Z\",\r
+
+      \        \"SalePrice\": 72817,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT1L2259662\",\r
+
+      \        \"SoldAt\": \"2021-07-28T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60700,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT0L0201134\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59354,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT9L2258839\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60064,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F37L8099954\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 70276,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0201552\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59971,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT0L0201487\",\r
+
+      \        \"SoldAt\": \"2021-08-10T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60271,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT4L0201251\",\r
+
+      \        \"SoldAt\": \"2021-08-11T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT6L2259768\",\r
+
+      \        \"SoldAt\": \"2021-08-23T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59696,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0201592\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59971,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT0L2258857\",\r
+
+      \        \"SoldAt\": \"2021-08-20T00:00:00Z\",\r
+
+      \        \"SalePrice\": 57696,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT8L2259285\",\r
+
+      \        \"SoldAt\": \"2021-08-20T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60090,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT5L2259759\",\r
+
+      \        \"SoldAt\": \"2021-08-12T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59758,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BTXL2259269\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59996,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0201655\",\r
+
+      \        \"SoldAt\": \"2021-07-28T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60371,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0201672\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59970,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"98861112XLK315339\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 87000,\r
+
+      \        \"FipeValueOnSale\": 92988\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT9L0201679\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59937,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT0L0201151\",\r
+
+      \        \"SoldAt\": \"2021-08-10T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60363,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT5L0201307\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 55000,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT7L2258905\",\r
+
+      \        \"SoldAt\": \"2021-08-04T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60690,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT3L2259727\",\r
+
+      \        \"SoldAt\": \"2021-08-10T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59354,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT6L2259771\",\r
+
+      \        \"SoldAt\": \"2021-08-11T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60396,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT1L0201627\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59871,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0201589\",\r
+
+      \        \"SoldAt\": \"2021-08-09T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59963,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"98861112XLK329089\",\r
+
+      \        \"SoldAt\": \"2021-08-13T00:00:00Z\",\r
+
+      \        \"SalePrice\": 83000,\r
+
+      \        \"FipeValueOnSale\": 92988\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT4L2258926\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60000,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0201611\",\r
+
+      \        \"SoldAt\": \"2021-08-19T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60363,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT5L0201582\",\r
+
+      \        \"SoldAt\": \"2021-08-18T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60363,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT8L2258900\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60696,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT5L0201601\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60063,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT5L2258885\",\r
+
+      \        \"SoldAt\": \"2021-08-20T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60396,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT8L2259822\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59996,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT2L0201748\",\r
+
+      \        \"SoldAt\": \"2021-08-18T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60663,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BTXL0201609\",\r
+
+      \        \"SoldAt\": \"2021-08-23T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59963,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT6L0201574\",\r
+
+      \        \"SoldAt\": \"2021-08-16T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59760,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT7L0201597\",\r
+
+      \        \"SoldAt\": \"2021-08-19T00:00:00Z\",\r
+
+      \        \"SalePrice\": 54960,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT8L2259450\",\r
+
+      \        \"SoldAt\": \"2021-08-18T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60696,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRB29BT5L2259017\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 60000,\r
+
+      \        \"FipeValueOnSale\": 64458\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F36L8103704\",\r
+
+      \        \"SoldAt\": \"2021-08-31T00:00:00Z\",\r
+
+      \        \"SalePrice\": 76550,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRKC9F37L8100066\",\r
+
+      \        \"SoldAt\": \"2021-08-06T00:00:00Z\",\r
+
+      \        \"SalePrice\": 69826,\r
+
+      \        \"FipeValueOnSale\": 75080\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"98861112XLK321320\",\r
+
+      \        \"SoldAt\": \"2021-07-27T00:00:00Z\",\r
+
+      \        \"SalePrice\": 83000,\r
+
+      \        \"FipeValueOnSale\": 92988\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"98861112XLK317902\",\r
+
+      \        \"SoldAt\": \"2021-07-30T00:00:00Z\",\r
+
+      \        \"SalePrice\": 85000,\r
+
+      \        \"FipeValueOnSale\": 92988\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"chassis\": \"9BRK29BT8L0202211\",\r
+
+      \        \"SoldAt\": \"2021-08-18T00:00:00Z\",\r
+
+      \        \"SalePrice\": 59763,\r
+
+      \        \"FipeValueOnSale\": 63967\r
+
+      \    }\r
+
+      ]"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,5 @@
+/Mobilidade/
+.env
+.env.*
+**/environments/*.yml
+**/environments/*.yaml

@@ -1,0 +1,31 @@
+info:
+  name: FinishCarReview
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/review"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"Observation\": \"Teste\",\r
+
+      \    \"reviewDate\": \"2021-05-03\",\r
+
+      \    \"Car\": \"fa5255b5-643d-4997-a81a-8d6d518b3b4e\",\r
+
+      \    \"Value\": 1000,\r
+
+      \    \"ReviewMilage\": 1300\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,29 @@
+info:
+  name: Alterar fim da recorrência
+  type: http
+  seq: 13
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/RecurrentPayment/e2377735-d7ff-4e44-ba6d-bef6547d6fba/EndDate
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+    - name: RequestId
+      value: ""
+      disabled: true
+  body:
+    type: text
+    data: '"2026-09-28"'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

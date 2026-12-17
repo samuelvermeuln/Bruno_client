@@ -1,0 +1,19 @@
+info:
+  name: GetCurrent
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/77FF6005-E655-4718-B1CF-8041596EB2B4/checkout"
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

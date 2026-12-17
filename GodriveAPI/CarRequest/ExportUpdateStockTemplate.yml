@@ -1,0 +1,81 @@
+info:
+  name: ExportUpdateStockTemplate
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/exportUpdateStock/template"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: ExportUpdateStockTemplate
+    request:
+      url: "{{Url}}/{{route}}/exportUpdateStock/template"
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Date
+          value: Tue, 07 Dec 2021 18:28:22 GMT
+        - name: Content-Type
+          value: application/octet-stream
+        - name: Server
+          value: Kestrel
+        - name: Content-Length
+          value: "3955"
+        - name: Content-Disposition
+          value: attachment; filename=Template_Data_Import_202112071528224518.xlsx; filename*=UTF-8''Template_Data_Import_202112071528224518.xlsx
+      body:
+        type: text
+        data: "PK\x03\x04\x14\0\b\b\b\0�{�S\x15X�\x15G\x01\0\0�\x04\0\0\x13\0\0\0[Content_Types].xml���N�0\x10E%�\x16%nY ��v�c\t�(\x1f`�Ic�/y���{&. ��TD�r�;s�u&�d����@F\eC+��HT\x10t46,[�x��E���Q.\x06h�\x0eP̦��.\x01V�\e�\x15=Q��\x12u\x0f^a\x13\x13\x04V���\"��LJ��\x12��ht%u\f\x04�j\x1a<�tr\a�Z;�n��\a�V���Պ8�d3Q�oYܧ\x1c��M0?��\x1fA�\f��`o\x13^�\x04��\x03�?L�\x06���]g5��מ[\x1aL\x19��\x1e��k��xe�\x1e:W�\x1e�gW�u�-��k���hg\t0 ��o�\"�,���A�v\x0e�P���?��u�P��j&{\0��欢\x1c
+
+          OzZ\x18~'\x03�(:[�\x14��H�\x1fw�Rz�A�*�y��W��y/�
+
+          \"�\x153}\aPK\a\b\x15X�\x15G\x01\0\0�\x04\0\0PK\x03\x04\x14\0\b\b\b\0�{�S�=���\0\0\0�\x02\0\0\v\0\0\0_rels/.rels���J\x031\x10�_%̽�m\x15\x11iڋ\b���\a\x18��LH��}{CA�R�\x1ezL�ϗ/?Y�G?�wJ��``^ՠ(Xv]h\f�n�f���`p8p \x03\aʰ^-_h@)#��bV�\x11��V$>h�mK\x1esőB9�q�(e�\x1a\x1d��ؐ^���N?\x19p�T\eg m�\x1c��\x10�\x126�v��G�{OA�\\�+QȘ\x1a\x12\x03�?8�o�}U��ϻ,.w���ړ�CAm9�,�2��+�~�8��e;\x1f\x13SB7�,�F���M+a�SF��4��,�����R�'�r�\tPK\a\b�=���\0\0\0�\x02\0\0PK\x03\x04\x14\0\b\b\b\0�{�S9;��\0\0\0W\x01\0\0\x0f\0\0\0xl/workbook.xml�P�J�0\x10~�0w7ՃHi���� (��c2ن&�0I]�̓��+�n)z�4�����|~u����;rv\x14{��5 0j2.�z������Н��7�I��[�a,%�Rf=bPyG\tc�,qP��|�d��xOz\x0e\x18��i�[��U�Iyt)���\x1f��\x18��#b\t~�
+
+          �E\x18��ի�s�-��B\x0e���]��\x14Q\x05��%\x19U𹐞@\\���/\0��������g\x13k��\x13\v;{��1>�Z\x15��\x16?�\0PK\a\b9;��\0\0\0W\x01\0\0PK\x03\x04\x14\0\b\b\b\0�{�S�b���\0\0\04\x02\0\0\x1a\0\0\0xl/_rels/workbook.xml.rels���j�0\f�_��8�`�Q��1�\x1e@�J\x1c�������k6VR(c���d��>���k\x1cԉ2�1\x18h�\x1a\x14\x05\e]\x1f:\x03����+(\x16\f\x0e�\x18��D\f��rK\x03JYa�'V�\x11؀\x17IoZ��4\"W1Q(/m�#Jis�\x13�#v�\x17u���\x01�L�q\x06��5��S���c���ޣ�\x1c)ȝ\b}��ȞH
+
+          \x14sGb�:b�]��PAߗY<R�e\x1a�_^M~���\x1f\x1a�1��I.��[�ǿ2��ګ\vPK\a\b�b���\0\0\04\x02\0\0PK\x03\x04\x14\0\b\b\b\0�{�S��\x1e��\x01\0\0�\x04\0\0\x18\0\0\0xl/worksheets/sheet1.xml���N�0\x18�_��+�?c\v`�I��x��\x15�h�ti��y�#�
+
+          �B\b�d��@K���zR�?���\x0f^�\x03���&���6�(X�M�^�W\x11�N�V�wUQ���\e��\t��ޭ\x11RyE9Q\v���Y+��D���\"Q�,�\e��9m4\x13\"Ik��V�b;\x05{��x�����%��50�\vfܻꁤe\x02o�u�!@il�\x17F[5\x19���7!޻�c�@ǲh\x06gv�'\t
+
+          Z�}��E�@ٶ��\x02��E��\x13p�\x1d\x1d\x04�|�w�
+
+          ]%\x10�\v�{�U��h��C\b�҂���.D\x13=\x1e��B�7�Q���\b\e�2r�`\x15�~p��\x1f\f�\v\v\b\x06}p�>\x1c���������!���\x14-�ݪ1�\x067&\x12e�1�)���:1:tҁ��\x13�1q�\x13xB�cb3�����9�\x1f\x13ٜ\bF\x02������\x1c�\x12g\"\t5w�؜%��\x12�)�/\x1dM2��m�2\x13BSi/���I\0PK\a\b��\x1e��\x01\0\0�\x04\0\0PK\x03\x04\x14\0\b\b\b\0�{�S��DV�\x01\0\0O\x05\0\0\r\0\0\0xl/styles.xml�T�n�0\x10�\x15�����\x16n )h�
+
+          �%(�\x1ez�DJ&��@�\x02;��C?��P>\x14�\t\f$A�^��pgv�]���_��NI���\x13F׸</0�7L��3\fg\e|�T\x0e���o9\a���\x16`�$��[��;7\x13��d0VQ�[;\x127YN�\v$%ɪ(>\x12E��M�g�*p�7��\x1a����\x06���
+
+          '�W~D\x0fTzge��T�\x04\\S):+\"JRn��\x02r�\x15����<]Hypp�\x13�T\x13\x05�V�~����~�5�F�E'&��>Z�/W\x1f��pF
+
+          \x16|��F\x1a���ոm7����W�@\x1co�d\"+q��T�A>.��:c�\x1f��w\tj*�\a\b|+�m\f�La�\f�Q!b��FS\x19�<�N��\x10֘y.g��jK���\\����c8�-��݀�L޲���@,a\x10�iI$�O��4��ݬ:n��E�2�jLhM��vC\x0e�\x06x\x0f�{�\x06�'_��\x0fm
+
+          \a��\x03��\a�^rΗ��OS�j�,��Z���\a\x14�\x17��w���t�YH?����E�nx�j�����\x01PK\a\b��DV�\x01\0\0O\x05\0\0PK\x03\x04\x14\0\b\b\b\0�{�S�����\0\0\0�\x01\0\0\x11\0\0\0docProps/core.xmlm�MJ�@\x10F�\x12z�T� \x12:��n\x04\x05A\x17n��Lc��Ucf���#y\x05{�F�Y\x16߫G����!7\a�7�dc\x18D״� ��a\x1aĞ�����U0�ŀ�8\"��(u�u���c��\x16�*�@�N��1�\x1e��\x0e���\x10��ۘ��2�\t�үjB�h�+���(Vp\x12�i5�o�ѫ2��[\x04F\x03:�\x18��k:�e\x19���\vK����\tϢ?�J\x1fȮ�<��|����\x0e^\x1eWk\eNMi\x14�4�g�\x0e�g��)����O1��$a\x05$��r�\x02PK\a\b�����\0\0\0�\x01\0\0PK\x03\x04\x14\0\b\b\b\0�{�S�\x02i��\0\0\0�\0\0\0\x10\0\0\0docProps/app.xml��A
+
+          �0\x14\x04Ы��m�\v�Ҵ\e\x0f�B܇�\r4?!�-��\\x$�`Dн�a��<_��\x16H�\x05�|_՜\x01�`\x1c\x0e��dw'�2)4j
+
+          \b�o�yߵ�\x14\"$r�Y\x0107\vI>\x12�F��G�*We���!yE%�A\x04k��sг\a$q��0A��|�n��\x1f�_\fV\x024`v�{�w����^PK\a\b�\x02i��\0\0\0�\0\0\0PK\x03\x04\x14\0\b\b\b\0�{�SaJO2�\0\0\0�\0\0\0\x13\0\0\0docProps/custom.xml��A
+
+          �0\x10\x05Ы���T\x17\"�i7\x1e���\x0f�\r4���\x16{6\x17\x1e�+\x18\x11t���?���?���g�B\"�A�]YI\x01�b�¨��Cq��؄��\x18@�\rHvmsN\x18!�\x03\x12\x19\bT����\x1ck��N�\r�y\x11r9`�sL��ap\x16Nh\x17\x0f�վ�\x0e�G���z�b�?޿�]��\x17�{O����m_PK\a\baJO2�\0\0\0�\0\0\0PK\x03\x04\x14\0\b\b\b\0�{�S���|�\0\0\0q\x01\0\0\x14\0\0\0xl/sharedStrings.xmlu�AN�@\fE�2�=��� ��*�@YTA%��2&\x19)�\tc\a�sp$.�@��JY����-竽\x1f�+Fv�
+
+          }�ȴB�u�\x17���=�Ҋ\x05��\x18\b\v���ժ̙E�(q�\a���\x18�\x06���0!%�\x1c�\aI2����`y@\x14?��,[\x1a\x0f����LR�K�fr/3V?:\x15�2��\x1a��qn��͗u���5Q��ct6��\x16�z?E8�\e\x10��\x1e�u�}8&-�s�\x11:�H�Zo�\e����u�񾫛�\t�~V~\x02PK\a\b���|�\0\0\0q\x01\0\0PK\x01\x02-\0\x14\0\b\b\b\0�{�S\x15X�\x15G\x01\0\0�\x04\0\0\x13\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0[Content_Types].xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S�=���\0\0\0�\x02\0\0\v\0\0\0\0\0\0\0\0\0\0\0\0\0�\x01\0\0_rels/.relsPK\x01\x02-\0\x14\0\b\b\b\0�{�S9;��\0\0\0W\x01\0\0\x0f\0\0\0\0\0\0\0\0\0\0\0\0\0�\x02\0\0xl/workbook.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S�b���\0\0\04\x02\0\0\x1a\0\0\0\0\0\0\0\0\0\0\0\0\0�\x03\0\0xl/_rels/workbook.xml.relsPK\x01\x02-\0\x14\0\b\b\b\0�{�S��\x1e��\x01\0\0�\x04\0\0\x18\0\0\0\0\0\0\0\0\0\0\0\0\0�\x04\0\0xl/worksheets/sheet1.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S��DV�\x01\0\0O\x05\0\0\r\0\0\0\0\0\0\0\0\0\0\0\0\0�\x06\0\0xl/styles.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S�����\0\0\0�\x01\0\0\x11\0\0\0\0\0\0\0\0\0\0\0\0\0�\b\0\0docProps/core.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S�\x02i��\0\0\0�\0\0\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\x01
+
+          \0\0docProps/app.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�SaJO2�\0\0\0�\0\0\0\x13\0\0\0\0\0\0\0\0\0\0\0\0\0�
+
+          \0\0docProps/custom.xmlPK\x01\x02-\0\x14\0\b\b\b\0�{�S���|�\0\0\0q\x01\0\0\x14\0\0\0\0\0\0\0\0\0\0\0\0\0�\v\0\0xl/sharedStrings.xmlPK\x05\x06\0\0\0\0
+
+          \0
+
+          \0�\x02\0\0�\f\0\0\0\0"

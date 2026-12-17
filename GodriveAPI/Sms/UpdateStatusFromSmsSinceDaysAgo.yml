@@ -1,0 +1,24 @@
+info:
+  name: UpdateStatusFromSmsSinceDaysAgo
+  type: http
+  seq: 9
+
+http:
+  method: PUT
+  url: "{{Url}}/{{controller}}/updateStatusFromSmsSinceDaysAgo?days=1"
+  params:
+    - name: days
+      value: "1"
+      type: query
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

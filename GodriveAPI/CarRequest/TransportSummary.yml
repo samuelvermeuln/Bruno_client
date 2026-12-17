@@ -1,0 +1,48 @@
+info:
+  name: TransportSummary
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/transportSummary"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: TransportSummary
+    request:
+      url: "{{Url}}/{{route}}/transportSummary"
+      method: GET
+    response:
+      body:
+        type: text
+        data: "[\r
+
+          \    {\r
+
+          \        \"count\": 10,\r
+
+          \        \"city\":\"Vitoria ES\"\r
+
+          \    },\r
+
+          \    {\r
+
+          \        \"count\": 10,\r
+
+          \        \"city\":\"Vitoria ES\"\r
+
+          \    }\r
+
+          ]"

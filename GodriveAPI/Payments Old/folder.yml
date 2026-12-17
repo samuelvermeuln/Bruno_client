@@ -1,0 +1,10 @@
+info:
+  name: Payments Old
+  type: folder
+  seq: 6
+
+request:
+  auth: inherit
+  scripts:
+    - type: before-request
+      code: bru.setEnvVar("controller", "payment")

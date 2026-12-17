@@ -1,0 +1,10 @@
+info:
+  name: ControlKM
+  type: folder
+  seq: 3
+
+request:
+  auth: inherit
+  scripts:
+    - type: before-request
+      code: bru.setEnvVar("controller", "ControlKM")

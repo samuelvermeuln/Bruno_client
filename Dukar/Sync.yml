@@ -1,0 +1,66 @@
+info:
+  name: Sync
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: https://devgosystem-api.aguiabranca.com.br/api/v1/trafficTicket/Sync
+  headers:
+    - name: token
+      value: crWDjJOET5Fp58lKfAePcC1yL9QPCoaez9PCg9ivcHpHnkpfSX60QeoGoCiHYkbFx6U0lED3XVxT5TmGzwzRu39s5IL1+fnlfSnRQKpC778Y0FDi3O4jkfpdOQvhSrLpW+vfCwRTATYXa0Dd7DK/c2VBSvw2SGU9V1p6f7RqYn34HS1ay5cLQN6PnglsgfaD9UNpDhBLCj4/eOu4C/mENz+Jl/Dj8KVesPLMWpUK5de8t3MasgObikY6e7Y31pxyx/TAK3FJPvpY7XBHxGiLgn5xDgUkKh4CegSaoanxjfUNfX1kidPaZykHWSj4jzJgzNx8tem1U9nHk/SzUt9iqVppsZn34djBx9j9E5d4LySzgSsFU2Y0HebM/xfWGT7DKK28iv/kYJlqyl7BTPdDAa9b+Pyx5+TsQZ2T2ViP8Iu1ISDBD9KQctsuGDgOAChqB/4PTqQxteT5gqCHMvuIlTa5oufrHm6pDGHNom4wqOIRdmasDVJ/F7SxyxrG6z5OFqpwkBqPhslKxxhBglidKXTgmg+RPWE8dPanIhv6ROBlJBieBy1kBvU5AqnSirOKJ+/Q4S2qw5Qj78EN1ht4CRrm3bQq+BM7OW8fOm6krWiogrF2Mbfc0H6VmB9rqoq2
+  body:
+    type: json
+    data: "[\r
+
+      \    {\r
+
+      \        \"Ait\": \"1A0382729\",\r
+
+      \        \"AitSource\": \"RV01268747\",\r
+
+      \        \"InfractionDateAndTime\": \"2020-03-17T05:17:00Z\",\r
+
+      \        \"InfractionID\": \"50020\",\r
+
+      \        \"InfractionDescription\": \"MULTA, POR NAO IDENTIFICACAO DO CONDUTOR INFRATOR, IMPOSTA A PESSOA JURIDICA\",\r
+
+      \        \"AgencyID\": \"126200\",\r
+
+      \        \"SelfSupportingOrgan\": \"DER - SP\",\r
+
+      \        \"Address\": \"SP 160 KM 048 METROS 400\",\r
+
+      \        \"City\": \"SAO VICENTE\",\r
+
+      \        \"State\": \"SP\",\r
+
+      \        \"Points\": 3,\r
+
+      \        \"ContractId\": \"7DEFD6CF-2211-477D-8C66-7D1E9E9F8BB8\",\r
+
+      \        \"Situation\": \"NIC\",\r
+
+      \        \"Status\": 0,\r
+
+      \        \"Value\": 160.22,\r
+
+      \        \"ExpirationDate\": \"2021-07-31T00:00:00Z\",\r
+
+      \        \"Register\": \"2021-07-20T00:00:00Z\",\r
+
+      \        \"UpdateDateTime\": \"2021-07-20T00:00:00Z\",\r
+
+      \        \"SupplierValue\": 132.22\r
+
+      \    }\r
+
+      \  ]"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

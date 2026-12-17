@@ -1,0 +1,27 @@
+info:
+  name: Estornar Pagamento
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/sales/bf85aa47-670c-4a5f-88d7-7eafe86d5abb/void/
+  headers:
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: Content-Type
+      value: text/json
+      disabled: true
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+  body:
+    type: text
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,29 @@
+info:
+  name: Tokenizar Cartão
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/RecurrentPayment/4BB17995-DD63-4E3E-8AA0-219B10B9680B/Reactivate
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+    - name: RequestId
+      value: ""
+      disabled: true
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,171 @@
+info:
+  name: Create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"description\": \"teste\",\r
+
+      \    \"completeDescription\": \"testestesteste\",\r
+
+      \    \"insuranceDeductible\": 0.0,\r
+
+      \    \"fuel\": 0,\r
+
+      \    \"colors\": [\r
+
+      \        {\r
+
+      \            \"name\": \"null\",\r
+
+      \            \"image\": \"null\"\r
+
+      \        }\r
+
+      \    ],\r
+
+      \    \"serialItems\": [\r
+
+      \        {\r
+
+      \            \"description\": \"null\"\r
+
+      \        }\r
+
+      \    ],\r
+
+      \    \"reviews\": [\r
+
+      \        {\r
+
+      \            \"notifyMileage\": 8000,\r
+
+      \            \"mileage\": 10000,\r
+
+      \            \"notifyTime\": 10,\r
+
+      \            \"time\": 12,\r
+
+      \            \"mileageRange\": 5000,\r
+
+      \            \"value\": 1000,\r
+
+      \            \"timeRange\": 5\r
+
+      \        },\r
+
+      \        {\r
+
+      \            \"notifyMileage\": 18000,\r
+
+      \            \"mileage\": 20000,\r
+
+      \            \"notifyTime\": 22,\r
+
+      \            \"time\": 24,\r
+
+      \            \"mileageRange\": 5000,\r
+
+      \            \"timeRange\": 5,\r
+
+      \            \"value\": 1000\r
+
+      \        },\r
+
+      \        {\r
+
+      \            \"notifyMileage\": 28000,\r
+
+      \            \"mileage\": 30000,\r
+
+      \            \"notifyTime\": 34,\r
+
+      \            \"time\": 36,\r
+
+      \            \"mileageRange\": 5000,\r
+
+      \            \"value\": 1000,\r
+
+      \            \"timeRange\": 5\r
+
+      \        },\r
+
+      \        {\r
+
+      \            \"notifyMileage\": 38000,\r
+
+      \            \"mileage\": 40000,\r
+
+      \            \"notifyTime\": 46,\r
+
+      \            \"time\": 48,\r
+
+      \            \"mileageRange\": 5000,\r
+
+      \            \"timeRange\": 5,\r
+
+      \            \"value\": 1000\r
+
+      \        }\r
+
+      \    ],\r
+
+      \    \"serasaSettings\": [\r
+
+      \        {\r
+
+      \            \"description\": \"null\",\r
+
+      \            \"paymentTypes\": [1,2],\r
+
+      \            \"documents\": [1,2],\r
+
+      \            \"minScore\": 0,\r
+
+      \            \"maxScore\": 0,\r
+
+      \            \"statusSerasa\": 0,\r
+
+      \            \"scoreRange\": \"null\"\r
+
+      \        }\r
+
+      \    ],\r
+
+      \    \"accessoryCombos\": [\r
+
+      \        {\r
+
+      \            \"description\": \"null\",\r
+
+      \            \"value\": 100,\r
+
+      \            \"accessoriesComboItems\": [\r
+
+      \                {\r
+
+      \                    \"description\": \"null\"\r
+
+      \                }\r
+
+      \            ]\r
+
+      \        }\r
+
+      \    ]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

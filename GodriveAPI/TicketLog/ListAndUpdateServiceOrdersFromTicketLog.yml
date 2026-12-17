@@ -1,0 +1,50 @@
+info:
+  name: ListAndUpdateServiceOrdersFromTicketLog
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:5500/v1/job/ListAndUpdateServiceOrdersFromTicketLog
+  headers:
+    - name: accept
+      value: application/json, text/plain, */*
+    - name: accept-language
+      value: pt-BR,pt;q=0.7
+    - name: authorization
+      value: Bearer {{token}}
+    - name: content-type
+      value: application/json
+    - name: origin
+      value: https://gosystem.aguiabranca.com.br
+    - name: priority
+      value: u=1, i
+    - name: referer
+      value: https://gosystem.aguiabranca.com.br/
+    - name: sec-ch-ua
+      value: '"Chromium";v="136", "Brave";v="136", "Not.A/Brand";v="99"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+    - name: sec-fetch-dest
+      value: empty
+    - name: sec-fetch-mode
+      value: cors
+    - name: sec-fetch-site
+      value: same-site
+    - name: sec-gpc
+      value: "1"
+    - name: user-agent
+      value: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+  body:
+    type: json
+    data: '{"page":1,"pageSize":10,"descending":true,"hasFiltered":false,"filters":[],"orderByProperty":"createdDate","includes":["responsibles.person","subcategory.category.description","carRequest.customer.name","carRequest.contract.contractNumber","creator.person.name","carRequest.customer.person","creator.person"]}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

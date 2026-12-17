@@ -1,0 +1,33 @@
+info:
+  name: UpdateCarMileage
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5500/v1/job/UpdateCarMileage
+  headers:
+    - name: sec-ch-ua-platform
+      value: '"Windows"'
+    - name: Authorization
+      value: Bearer {{token}}
+    - name: Referer
+      value: http://localhost:4300/
+    - name: sec-ch-ua
+      value: '"Brave";v="131", "Chromium";v="131", "Not_A Brand";v="24"'
+    - name: sec-ch-ua-mobile
+      value: ?0
+    - name: User-Agent
+      value: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+    - name: Accept
+      value: application/json, text/plain, */*
+    - name: Content-Type
+      value: application/json
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

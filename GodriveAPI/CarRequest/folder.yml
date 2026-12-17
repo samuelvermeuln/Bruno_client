@@ -1,0 +1,10 @@
+info:
+  name: CarRequest
+  type: folder
+  seq: 10
+
+request:
+  auth: inherit
+  scripts:
+    - type: before-request
+      code: bru.setEnvVar("controller", "CarRequest")

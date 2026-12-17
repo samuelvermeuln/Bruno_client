@@ -1,0 +1,41 @@
+info:
+  name: Delete
+  type: http
+  seq: 2
+
+http:
+  method: DELETE
+  url: "{{Url}}/{{controller}}/b951ecd8-9b05-46eb-ba39-42d99fbb4bb9"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: Delete
+    request:
+      url: "{{Url}}/{{controller}}/b951ecd8-9b05-46eb-ba39-42d99fbb4bb9"
+      method: DELETE
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Content-Type
+          value: application/json; charset=utf-8
+        - name: Server
+          value: Microsoft-IIS/10.0
+        - name: Date
+          value: Mon, 13 Dec 2021 13:13:16 GMT
+      body:
+        type: json
+        data: '"b951ecd8-9b05-46eb-ba39-42d99fbb4bb9"'

@@ -1,0 +1,19 @@
+info:
+  name: ReprocessSincByDay
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{Url}}/{{controller}}/reprocessSync/ByDay"
+  body:
+    type: json
+    data: "[\r\n    \"{{yesterday}}\"\r\n]"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

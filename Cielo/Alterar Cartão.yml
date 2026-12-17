@@ -1,0 +1,67 @@
+info:
+  name: Alterar Cartão
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/RecurrentPayment/20EF54A2-E507-4191-9D61-CCFAB17CDC18/Payment
+  headers:
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: Content-Type
+      value: text/json
+      disabled: true
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+  body:
+    type: text
+    data: "{\r
+
+      \    \"type\": \"CreditCard\",\r
+
+      \    \"amount\": 1000,\r
+
+      \    \"installments\": 1,\r
+
+      \    \"softDescriptor\": \"Go Drive\",\r
+
+      \    \"isCryptocurrencyNegotiation\": false,\r
+
+      \    \"currency\": \"BRL\",\r
+
+      \    \"country\": \"BRA\",\r
+
+      \    \"serviceTaxAmount\": 0.0,\r
+
+      \    \"interest\": 0,\r
+
+      \    \"capture\": false,\r
+
+      \    \"creditCard\": {\r
+
+      \        \"cardNumber\": \"522681932990062\",\r
+
+      \        \"holder\": \"RODRIGO C T JUNIOR\",\r
+
+      \        \"expirationDate\": \"10/2027\",\r
+
+      \        \"securityCode\": \"003\",        \r
+
+      \        \"brand\": \"Master\",\r
+
+      \         \"saveCard\":true,\r
+
+      \          \"cardToken\":\"2faaec7d-19da-4604-8f5b-a33afbf4912f\",\r
+
+      \    }\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

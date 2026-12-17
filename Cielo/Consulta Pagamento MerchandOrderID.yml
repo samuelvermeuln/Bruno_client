@@ -1,0 +1,27 @@
+info:
+  name: Consulta Pagamento MerchandOrderID
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: https://apiquery.cieloecommerce.cielo.com.br/1/sales?merchantOrderId=c5455249-
+  headers:
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: Content-Type
+      value: text/json
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+  params:
+    - name: merchantOrderId
+      value: c5455249-
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

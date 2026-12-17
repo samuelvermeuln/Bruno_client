@@ -1,0 +1,140 @@
+info:
+  name: https://hmlapp-meugodrive.aguiabranca.com.br/api/v1/trafficTicket/Sync
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: https://hmlapp-meugodrive.aguiabranca.com.br/api/v1/trafficTicket/Sync
+  headers:
+    - name: token
+      value: zND8Wq6rgrULnKuhfQ3EhsGjTJhO6om7aE3wZ0l3RIU+UWhNcViS1q1HqYl/UMQV1bOOeFZY9u04snoP3pfkBU/t7NQz8Ab+wds/e19KWs3kFp1oWXIVgE7n482+x+USUhA/esoXTIsdX440KnottEUgPLS+xXSKNCnBDheANt6zKLjMC15xjKX2dX8Igc+q8ewUepaGSzccdQbm5zgFEyyVCA1U750ZhjIs1uYnoJTvivkViS/nwnolSC6VcnYxeCu2fY3CGD0p4eg+OxdWlw==
+  body:
+    type: json
+    data: "  [\r
+
+      \    {\r
+
+      \      \"Ait\":\"684681638512\",\r
+
+      \      \"InfractionDateAndTime\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"LicensePlate\":\"QRJ2D34\",\r
+
+      \      \"Renavam\":\"{{renavam}}\",\r
+
+      \      \"InfractionID\":\"74550\",\r
+
+      \      \"InfractionDescription\":\"TRANSITAR EM VELOCIDADE SUPERIOR A MAXIMA PERMITIDA EM ATE 20\",\r
+
+      \      \"AgencyID\":\"271070\",\r
+
+      \      \"SelfSupportingOrgan\":\"DER - ES\",\r
+
+      \      \"Situation\":\"IMPOSTO\",\r
+
+      \      \"Address\":\"BR-101 KM-291 UF-ES\",\r
+
+      \      \"City\":\"Vila Velha\",\r
+
+      \      \"State\":\"ES\",\r
+
+      \      \"Points\":5,\r
+
+      \      \"LimitDateForDriverPresentation\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"Status\":0,\r
+
+      \      \"Value\":180.95,\r
+
+      \      \"ExpirationDate\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"Register\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"ContractId\":\"E59232E5-8DAA-4C2E-9B28-4270ADC86306\",\r
+
+      \      \"NotificationStatus\":true,\r
+
+      \      \"DriverIndication\":false,\r
+
+      \      \"SupplierDateNotified\":\"2020-06-27T03:20:07\",\r
+
+      \      \"Reason\":\"Não optou indicar pelo motivo x\",\r
+
+      \      \"DateIndication\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"UpdateDateTime\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"SupplierPaymentDate\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"SupplierValue\":130.30\r
+
+      \    },\r
+
+      \    {\r
+
+      \      \"Ait\":\"RV01297270\",\r
+
+      \      \"InfractionDateAndTime\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"LicensePlate\":\"QRJ2D34\",\r
+
+      \      \"Renavam\":\"{{renavam}}\",\r
+
+      \      \"InfractionID\":\"74550\",\r
+
+      \      \"InfractionDescription\":\"TRANSITAR EM VELOCIDADE SUPERIOR A MAXIMA PERMITIDA EM ATE 20\",\r
+
+      \      \"AgencyID\":\"271070\",\r
+
+      \      \"SelfSupportingOrgan\":\"DER - ES\",\r
+
+      \      \"Situation\":\"IMPOSTO\",\r
+
+      \      \"Address\":\"BR-101 KM-291 UF-ES\",\r
+
+      \      \"City\":\"Vila Velha\",\r
+
+      \      \"State\":\"ES\",\r
+
+      \      \"Points\":5,\r
+
+      \      \"LimitDateForDriverPresentation\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"Status\":0,\r
+
+      \      \"Value\":180.95,\r
+
+      \      \"ExpirationDate\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"Register\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"ContractId\":\"E59232E5-8DAA-4C2E-9B28-4270ADC86306\",\r
+
+      \      \"NotificationStatus\":true,\r
+
+      \      \"DriverIndication\":false,\r
+
+      \      \"SupplierDateNotified\":\"2020-06-27T03:20:07\",\r
+
+      \      \"Reason\":\"Não optou indicar pelo motivo x\",\r
+
+      \      \"DateIndication\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"UpdateDateTime\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"SupplierPaymentDate\":\"2020-06-27T03:20:07Z\",\r
+
+      \      \"SupplierValue\":130.30\r
+
+      \    }\r
+
+      \  ]"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

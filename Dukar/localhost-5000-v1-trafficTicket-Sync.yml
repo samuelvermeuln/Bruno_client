@@ -1,0 +1,70 @@
+info:
+  name: localhost:5000/v1/trafficTicket/Sync
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: localhost:5500/v1/trafficTicket/Sync
+  headers:
+    - name: token
+      value: zND8Wq6rgrULnKuhfQ3EhsGjTJhO6om7aE3wZ0l3RIU+UWhNcViS1q1HqYl/UMQV1bOOeFZY9u04snoP3pfkBU/t7NQz8Ab+wds/e19KWs3kFp1oWXIVgE7n482+x+USUhA/esoXTIsdX440KnottEUgPLS+xXSKNCnBDheANt6zKLjMC15xjKX2dX8Igc+q8ewUepaGSzccdQbm5zgFEyyVCA1U750ZhjIs1uYnoJTvivkViS/nwnolSC6VcnYxeCu2fY3CGD0p4eg+OxdWlw==
+  body:
+    type: json
+    data: "[\r
+
+      \    {\r
+
+      \        \"Ait\": \"AG0889108334\",\r
+
+      \        \"AitSource\": \"AG08891084\",\r
+
+      \        \"InfractionDateAndTime\": \"2020-03-17T05:17:00Z\",\r
+
+      \        \"InfractionID\": \"50020\",\r
+
+      \        \"InfractionDescription\": \"MULTA, POR NAO IDENTIFICACAO DO CONDUTOR INFRATOR, IMPOSTA A PESSOA JURIDICA\",\r
+
+      \        \"AgencyID\": \"126200\",\r
+
+      \        \"SelfSupportingOrgan\": \"DER - SP\",\r
+
+      \        \"Address\": \"SP 160 KM 048 METROS 400\",\r
+
+      \        \"City\": \"SAO VICENTE\",\r
+
+      \        \"State\": \"SP\",\r
+
+      \        \"Points\": 3,\r
+
+      \        \"ContractId\": \"6CDE739B-F76C-477C-BEED-8CE2E26C6873\",\r
+
+      \        \"Situation\": \"NIC\",\r
+
+      \        \"Status\": 0,\r
+
+      \        \"Value\": 293.47,\r
+
+      \        \"ExpirationDate\": \"2021-07-31T00:00:00Z\",\r
+
+      \        \"Register\": \"2021-07-20T00:00:00Z\",\r
+
+      \        \"UpdateDateTime\": \"2021-07-20T00:00:00Z\",\r
+
+      \        \"SupplierValue\": 293.47,\r
+
+      \        \"LicensePlate\": \"QMZ7C83\"\r
+
+      \    }\r
+
+      \  ]"
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

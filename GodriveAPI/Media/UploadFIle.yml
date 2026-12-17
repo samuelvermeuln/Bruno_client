@@ -1,0 +1,23 @@
+info:
+  name: UploadFIle
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/UploadFIle"
+  body:
+    type: multipart-form
+    data:
+      - name: file
+        type: file
+        value:
+          - /C:/Users/fabioscalzer/Pictures/Desenho_-_Alteracao_de_vigencia_do_contrato_2.pdf
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

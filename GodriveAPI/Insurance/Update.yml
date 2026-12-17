@@ -1,0 +1,113 @@
+info:
+  name: Update
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: "{{Url}}/{{controller}}/a949529e-2b18-4940-983c-2684aabe2481"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"title\": \"Etios com invalidez por moises\",\r
+
+      \    \"version\": 1,\r
+
+      \    \"isCurrent\": true,\r
+
+      \    \"totalFranchiseValue\": 1011.51,\r
+
+      \    \"carModel\": {\r
+
+      \        \"description\": \"Etios Sedã\",\r
+
+      \        \"completeDescription\": \"Etios Sedã\",\r
+
+      \        \"insuranceDeductible\": 1559.00,\r
+
+      \        \"fuel\": 0,\r
+
+      \        \"id\": \"e22786e9-afcf-4d5f-99be-65bb4e15c79c\"\r
+
+      \    },\r
+
+      \    \"coverages\": [\r
+
+      \        {\r
+
+      \            \"title\": \"Vidro\",\r
+
+      \            \"description\": \"Vidro no caso de bater preedaaaa\",\r
+
+      \            \"isPublic\": true,\r
+
+      \            \"franchiseValue\": 100,\r
+
+      \            \"maxIndemnity\": 120,\r
+
+      \            \"isExempt\": false,\r
+
+      \            \"Id\": \"c8c3c791-489f-425b-9220-d44181a077a9\",\r
+
+      \            \"active\": true,\r
+
+      \            \"updatedBy\": \"a555c492-eca2-4d3e-a444-e66e23626056\",\r
+
+      \            \"createdDate\": \"2021-10-21T19:24:21.802941\",\r
+
+      \            \"deletedDate\": \"0001-01-01T00:00:00\",\r
+
+      \            \"lastUpdate\": \"2021-10-21T19:24:21.802941\"\r
+
+      \        },\r
+
+      \        {\r
+
+      \            \"title\": \"INVALIDEZ POR MORTE 24\",\r
+
+      \            \"version\": 1,\r
+
+      \            \"description\": \"APENAS UMA DESCRIÇÃO PARA TESTE 24 mais tu e gay é\",\r
+
+      \            \"isPublic\": true,\r
+
+      \            \"franchiseValue\": 10,\r
+
+      \            \"maxIndemnity\": 12,\r
+
+      \            \"isExempt\": true,\r
+
+      \            \"id\": \"8f803802-b698-4813-ad1a-8c694628811d\",\r
+
+      \            \"active\": true,\r
+
+      \            \"createdDate\": \"2021-10-14T16:34:05\",\r
+
+      \            \"lastUpdate\": \"2021-10-21T18:10:29\"\r
+
+      \        }\r
+
+      \    ],\r
+
+      \    \"id\": \"a949529e-2b18-4940-983c-2684aabe2481\",\r
+
+      \    \"active\": true,\r
+
+      \    \"createdDate\": \"2021-10-19T20:07:18\",\r
+
+      \    \"lastUpdate\": \"2021-10-21T21:45:58\"\r
+
+      }"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

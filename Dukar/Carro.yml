@@ -1,0 +1,19 @@
+info:
+  name: Carro
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: https://app-meugodrive.aguiabranca.com.br/api/v1/trafficTicket/Cars/
+  headers:
+    - name: token
+      value: crWDjJOET5Fp58lKfAePcC1yL9QPCoaez9PCg9ivcHpHnkpfSX60QeoGoCiHYkbFx6U0lED3XVxT5TmGzwzRu39s5IL1+fnlfSnRQKpC778Y0FDi3O4jkfpdOQvhSrLpW+vfCwRTATYXa0Dd7DK/c2VBSvw2SGU9V1p6f7RqYn34HS1ay5cLQN6PnglsgfaD9UNpDhBLCj4/eOu4C/mENz+Jl/Dj8KVesPLMWpUK5de8t3MasgObikY6e7Y31pxyx/TAK3FJPvpY7XBHxGiLgn5xDgUkKh4CegSaoanxjfUNfX1kidPaZykHWSj4jzJgzNx8tem1U9nHk/SzUt9iqVppsZn34djBx9j9E5d4LySzgSsFU2Y0HebM/xfWGT7DKK28iv/kYJlqyl7BTPdDAa9b+Pyx5+TsQZ2T2ViP8Iu1ISDBD9KQctsuGDgOAChqB/4PTqQxteT5gqCHMvuIlTa5oufrHm6pDGHNom4wqOIRdmasDVJ/F7SxyxrG6z5OFqpwkBqPhslKxxhBglidKXTgmg+RPWE8dPanIhv6ROBlJBieBy1kBvU5AqnSirOKJ+/Q4S2qw5Qj78EN1ht4CRrm3bQq+BM7OW8fOm6krWiogrF2Mbfc0H6VmB9rqoq2
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

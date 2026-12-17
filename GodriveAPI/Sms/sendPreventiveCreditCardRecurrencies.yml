@@ -1,0 +1,23 @@
+info:
+  name: sendPreventiveCreditCardRecurrencies
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/sendPreventiveCreditCardRecurrencies"
+  body:
+    type: json
+    data: '"{{currentdate}}"'
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

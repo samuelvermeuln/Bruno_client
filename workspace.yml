@@ -1,0 +1,18 @@
+opencollection: 1.0.0
+info:
+  name: "Bruno_client"
+  type: workspace
+
+collections:
+  - name: "Cielo"
+    path: "Cielo"
+  - name: "Dukar"
+    path: "Dukar"
+  - name: "GodriveAPI"
+    path: "GodriveAPI"
+  - name: "Sample API Collection"
+    path: "Sample API Collection"
+
+specs:
+
+docs: ''

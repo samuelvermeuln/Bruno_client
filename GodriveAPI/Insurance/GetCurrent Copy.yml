@@ -1,0 +1,23 @@
+info:
+  name: GetCurrent Copy
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/d85c0afd-897b-43d4-a2cb-e3e62ace64f6/DocumentPdf/12"
+  body:
+    type: json
+    data: ""
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

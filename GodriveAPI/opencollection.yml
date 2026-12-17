@@ -1,0 +1,41 @@
+opencollection: 1.0.0
+
+info:
+  name: GodriveAPI
+
+request:
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+  variables:
+    - name: controller
+      value: invalid
+    - name: currentdate
+      value: ""
+    - name: Url
+      value: ""
+    - name: supabase_service_role_api_key_1bhe
+      value: ""
+    - name: bearer_token_0y0h
+      value: ""
+    - name: bearer_token_04p8
+      value: ""
+  scripts:
+    - type: before-request
+      code: "var moment = require('moment');\r
+
+        \r
+
+        bru.setEnvVar('currentdate', moment().format((\"YYYY-MM-DD\")));\r
+
+        \r
+
+        bru.setEnvVar('yesterday', moment().subtract(1, 'day').toISOString());"
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

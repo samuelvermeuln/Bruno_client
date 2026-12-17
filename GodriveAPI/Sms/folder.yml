@@ -1,0 +1,10 @@
+info:
+  name: Sms
+  type: folder
+  seq: 15
+
+request:
+  auth: inherit
+  scripts:
+    - type: before-request
+      code: bru.setEnvVar("controller", "Sms")

@@ -1,0 +1,27 @@
+info:
+  name: GetCarReview
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/carReview"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"carId\": \"fa5255b5-643d-4997-a81a-8d6d518b3b4e\",\r
+
+      \    \"reviewDate\": \"2020-05-03\",\r
+
+      \    \"currentMileage\": 13000\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,20 @@
+info:
+  name: GetActiveByCustomer
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/current/8ac3fe3e-e395-4656-bbf7-cc3f331e8791/customer"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

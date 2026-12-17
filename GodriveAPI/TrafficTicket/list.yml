@@ -1,0 +1,68 @@
+info:
+  name: list
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/list/{{page}}/{{pageSize}}?search=RBD8E89"
+  params:
+    - name: notificationStatus
+      value: ""
+      type: query
+      disabled: true
+    - name: search
+      value: RBD8E89
+      type: query
+    - name: initialDate
+      value: ""
+      type: query
+      disabled: true
+    - name: finalDate
+      value: ""
+      type: query
+      disabled: true
+    - name: status
+      value: ""
+      type: query
+      disabled: true
+    - name: trackingStatus
+      value: ""
+      type: query
+      disabled: true
+    - name: supplierPaymentStatus
+      value: ""
+      type: query
+      disabled: true
+    - name: paymentStatus
+      value: ""
+      type: query
+      disabled: true
+    - name: payableStatus
+      value: ""
+      type: query
+      disabled: true
+    - name: driverIndication
+      value: ""
+      type: query
+      disabled: true
+    - name: carStockOrigin
+      value: ""
+      type: query
+      disabled: true
+    - name: itemDashboardType
+      value: ""
+      type: query
+      disabled: true
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

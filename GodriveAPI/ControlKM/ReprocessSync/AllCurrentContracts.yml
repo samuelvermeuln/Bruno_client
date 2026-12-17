@@ -1,0 +1,27 @@
+info:
+  name: AllCurrentContracts
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: "{{Url}}/{{controller}}/reprocessSync/allCurrentContracts"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"title\": \"Vidro\",\r
+
+      \    \"description\": \"Vidro no caso de bater preedaaa\",\r
+
+      \    \"isPublic\": true\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,10 @@
+info:
+  name: TrafficTicketDiscount
+  type: folder
+  seq: 14
+
+request:
+  auth: inherit
+  scripts:
+    - type: before-request
+      code: bru.setEnvVar("controller", "TrafficTicketDiscount")

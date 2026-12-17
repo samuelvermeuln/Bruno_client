@@ -1,0 +1,76 @@
+info:
+  name: Demobilized
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/vehiclesSentToSale?pageIndex=1&pageSize=4"
+  params:
+    - name: pageIndex
+      value: "1"
+      type: query
+    - name: pageSize
+      value: "4"
+      type: query
+  body:
+    type: json
+    data: "{\r
+
+      \    \"model\": \"E22786E9-AFCF-4D5F-99BE-65BB4E15C79C\",\r
+
+      \    \"carVersion\": \"6C23B7B0-AD3B-4AEA-B0F5-31621FE7E8E5\",\r
+
+      \    \"color\": \"BB106967-AB8A-406E-82A7-0CDD11229EE4\",\r
+
+      \    \"licensePlate\": \"QRJ4H72\",\r
+
+      \    \"chassis\": \"9BRK29BT9L9193172\",\r
+
+      \    \"renavam\": \"1201377473\",\r
+
+      \    \"modelYear\": 2020,\r
+
+      \    \"manufactureYear\": 2020,\r
+
+      \    \"deliveryDate\": \"2019-08-23T03:00:00.000Z\",\r
+
+      \    \"FactoryReceiptDate\":\"2019-08-23T03:00:00.000Z\",\r
+
+      \    \"licensePlateState\": \"ES\",\r
+
+      \    \"buyState\": \"SP\",\r
+
+      \    \"fipeCode\": \"002162-8\",\r
+
+      \    \"forecastSalePrice\": 53800.00,\r
+
+      \    \"insuranceDeductible\": 1559.00,\r
+
+      \    \"forecastPlan\": {\r
+
+      \        \"Id\": \"ED67F12A-4574-4559-984F-07AB8FCA37E3\"\r
+
+      \    },\r
+
+      \    \"stockOrigin\": 2,\r
+
+      \    \"stock\": \"28D46BA7-3519-4816-B17B-42F8AB4E746E\",\r
+
+      \    \"licenseFeeStatus\": 0,\r
+
+      \    \"stockType\": 0,\r
+
+      \    \"billingStatus\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

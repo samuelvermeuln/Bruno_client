@@ -1,0 +1,23 @@
+info:
+  name: Publish
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{Url}}/{{controller}}/3eefe77d-c0d3-4323-9753-095a95f13126"
+  body:
+    type: json
+    data: ""
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

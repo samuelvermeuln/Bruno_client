@@ -1,0 +1,71 @@
+info:
+  name: Create
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{Url}}/{{controller}}/"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"model\": \"e763e724-47ff-463b-a161-a7a660f86a8e\",\r
+
+      \    \"carVersion\": \"6C23B7B0-AD3B-4AEA-B0F5-31621FE7E8E5\",\r
+
+      \    \"color\": \"3715232a-2973-4b16-9ed8-915957c8c037\",\r
+
+      \    \"licensePlate\": \"QRJ4J30\",\r
+
+      \    \"chassis\": \"9BRK55BT9L9193584\",\r
+
+      \    \"renavam\": \"2421347484\",\r
+
+      \    \"modelYear\": 2020,\r
+
+      \    \"manufactureYear\": 2020,\r
+
+      \    \"deliveryDate\": \"2019-08-23T03:00:00.000Z\",\r
+
+      \    \"FactoryReceiptDate\":\"2019-08-23T03:00:00.000Z\",\r
+
+      \    \"licensePlateState\": \"ES\",\r
+
+      \    \"buyState\": \"SP\",\r
+
+      \    \"fipeCode\": \"002162-8\",\r
+
+      \    \"forecastSalePrice\": 53800.00,\r
+
+      \    \"insuranceDeductible\": 1559.00,\r
+
+      \    \"forecastPlan\": {\r
+
+      \        \"Id\": \"ED67F12A-4574-4559-984F-07AB8FCA37E3\"\r
+
+      \    },\r
+
+      \    \"stockOrigin\": 2,\r
+
+      \    \"stock\": \"28D46BA7-3519-4816-B17B-42F8AB4E746E\",\r
+
+      \    \"licenseFeeStatus\": 0,\r
+
+      \    \"stockType\": 0,\r
+
+      \    \"billingStatus\": 1\r
+
+      }"
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

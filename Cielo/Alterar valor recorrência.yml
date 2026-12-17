@@ -1,0 +1,29 @@
+info:
+  name: Alterar valor recorrência
+  type: http
+  seq: 10
+
+http:
+  method: PUT
+  url: https://api.cieloecommerce.cielo.com.br/1/RecurrentPayment/50A420B5-9FBB-4345-A849-900E825BFDFA/Amount
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: MerchantId
+      value: d50686b5-e786-4903-818a-11586c79cfcf
+    - name: MerchantKey
+      value: EedwHydofiigtS93Pvfc2TN9ixfm6rNfAVnjMiFd
+    - name: RequestId
+      value: ""
+      disabled: true
+  body:
+    type: json
+    data: "169000"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

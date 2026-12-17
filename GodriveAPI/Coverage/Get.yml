@@ -1,0 +1,23 @@
+info:
+  name: Get
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{Url}}/{{controller}}/C8C3C791-489F-425B-9220-D44181A077A9"
+  body:
+    type: json
+    data: ""
+  auth:
+    type: apikey
+    key: token
+    value: "{{token}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

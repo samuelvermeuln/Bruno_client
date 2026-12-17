@@ -8,6 +8,10 @@ variables:
   name: password
 - secret: true
   name: webhookToken
+- secret: true
+  name: token
+- name: renavam
+  value: ''
 - name: contractId
   value: 00000000-0000-0000-0000-000000000000
 - name: paymentId
