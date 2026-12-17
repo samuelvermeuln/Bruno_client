@@ -1,0 +1,23 @@
+info:
+  name: POST webhook
+  type: http
+  seq: 2
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/webhook'
+  headers:
+  - name: Token
+    value: '{{webhookToken}}'
+  body:
+    type: multipart-form
+    data:
+    - name: file
+      type: file
+      value: []
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+docs: POST webhook (header Token = Nbs:TokenWebhook; form-data com o arquivo)

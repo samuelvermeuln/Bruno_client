@@ -1,0 +1,33 @@
+info:
+  name: POST notificationMessage
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/notificationMessage'
+  headers:
+  - name: Content-Type
+    value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "reference": "1001",
+        "codTipoFatura": "GD",
+        "nrFatura": 123,
+        "dataEmissao": "2027-01-15",
+        "dataBaixa": "2027-01-16",
+        "parcelas": "1",
+        "valorPrincipal": 3500.00,
+        "saldoOutros": 0
+      }
+  auth:
+    type: bearer
+    token: '{{token}}'
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+docs: POST notificationMessage (perfil Nbs)

@@ -1,0 +1,6 @@
+info:
+  name: NBS
+  type: folder
+  seq: 2
+request: {}
+docs: 'Rotas do NbsController (/v1/Nbs). Faça o Login (GAB/Login) primeiro: o token é gravado em {{token}}. Preencha contractId e paymentId no ambiente Local. As rotas do simulador exigem Nbs:Go:SimulatorEnabled=true e perfil Admin, e não chamam o NB

@@ -1,0 +1,36 @@
+info:
+  name: ESTORNO - resultado do estorno
+  type: http
+  seq: 3
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/retorno'
+  headers:
+  - name: Content-Type
+    value: application/json
+  - name: Idempotency-Key
+    value: '{{idEvento}}'
+  body:
+    type: json
+    data: |-
+      {
+        "idEvento": "{{idEvento}}",
+        "numeroContrato": 1001,
+        "complementoContrato": 0,
+        "codParcelaExt": "{{paymentId}}",
+        "statusEstorno": "CONCLUIDO"
+      }
+  auth:
+    type: bearer
+    token: '{{token}}'
+runtime:
+  variables:
+  - name: idEvento
+    value: ESTORNO-1-1
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+docs: ESTORNO - resultado do estorno (CONCLUIDO)

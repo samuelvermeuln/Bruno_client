@@ -1,0 +1,27 @@
+info:
+  name: Erro esperado 400 - Idempotency-Key diferente do idEvento
+  type: http
+  seq: 7
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/retorno'
+  headers:
+  - name: Content-Type
+    value: application/json
+  - name: Idempotency-Key
+    value: OUTRO-ID
+  body:
+    type: json
+    data: |-
+      {
+        "idEvento": "STATUS-1-1001-GD-AUTORIZADA"
+      }
+  auth:
+    type: bearer
+    token: '{{token}}'
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

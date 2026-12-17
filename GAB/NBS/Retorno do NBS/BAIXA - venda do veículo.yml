@@ -1,0 +1,37 @@
+info:
+  name: BAIXA - venda do veículo
+  type: http
+  seq: 5
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/retorno'
+  headers:
+  - name: Content-Type
+    value: application/json
+  - name: Idempotency-Key
+    value: '{{idEvento}}'
+  body:
+    type: json
+    data: |-
+      {
+        "idEvento": "{{idEvento}}",
+        "chassi": "9BWZZZ377VT004251",
+        "codPatrimonio": "PAT-0001",
+        "numeroNfeVenda": "9876",
+        "chaveNfe": "00000000000000000000000000000000000000000000",
+        "dataVenda": "2027-01-20",
+        "valorVenda": 85000.00
+      }
+  auth:
+    type: bearer
+    token: '{{token}}'
+runtime:
+  variables:
+  - name: idEvento
+    value: BAIXA-1-5001-GD
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

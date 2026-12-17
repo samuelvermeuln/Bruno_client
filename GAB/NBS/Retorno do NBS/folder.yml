@@ -1,0 +1,9 @@
+info:
+  name: Retorno do NBS
+  type: folder
+  seq: 2
+request: {}
+docs: |-
+  Retorno do NBS (Go) - POST retorno
+
+  Perfil Nbs. O header Idempotency-Key deve ser igual ao idEvento do corpo. O tipo vem do prefixo do idEvento (STATUS-, LINKS-, ESTORNO-, BAIXA-). Sucesso: 200 com { idEvento, tipo }.

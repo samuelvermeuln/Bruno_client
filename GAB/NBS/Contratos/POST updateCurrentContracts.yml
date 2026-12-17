@@ -1,0 +1,20 @@
+info:
+  name: POST updateCurrentContracts
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/updateCurrentContracts'
+  auth:
+    type: bearer
+    token: '{{token}}'
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+docs: |-
+  POST updateCurrentContracts - envia chassi/ncm/descricaoVeic de todos os contratos vigentes (alteracao-contrato-titulo)
+
+  Perfis: Administrative, Admin ou Contracts. Retorna NbsContractsUpdateResultDTO (atualizados, pulados, falhas). Chama o NBS de verdade (Nbs:Go:Enabled).

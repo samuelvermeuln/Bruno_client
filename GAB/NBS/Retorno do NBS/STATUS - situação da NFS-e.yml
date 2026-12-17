@@ -1,0 +1,47 @@
+info:
+  name: STATUS - situação da NFS-e
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{baseUrl}}/v1/Nbs/retorno'
+  headers:
+  - name: Content-Type
+    value: application/json
+  - name: Idempotency-Key
+    value: '{{idEvento}}'
+  body:
+    type: json
+    data: |-
+      {
+        "idEvento": "{{idEvento}}",
+        "numeroContrato": 1001,
+        "complementoContrato": 0,
+        "codParcelaExt": "{{paymentId}}",
+        "codParcelaFonteExt": "{{paymentId}}",
+        "tipoNota": "REGULAR",
+        "statusNfse": "OK",
+        "descricaoStatus": "NFS-e autorizada",
+        "codigoRetorno": "100",
+        "mensagemRetorno": "Autorizada",
+        "chaveAcesso": "00000000000000000000000000000000000000000000000000",
+        "protocolo": "123456789",
+        "numeroNfse": "1234",
+        "dataEmissao": "2027-01-15",
+        "valorServico": 3500.00,
+        "valorCbs": 31.50,
+        "valorIbs": 3.50
+      }
+  auth:
+    type: bearer
+    token: '{{token}}'
+runtime:
+  variables:
+  - name: idEvento
+    value: STATUS-1-1001-GD-AUTORIZADA
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

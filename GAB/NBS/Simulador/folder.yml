@@ -1,0 +1,6 @@
+info:
+  name: Simulador
+  type: folder
+  seq: 3
+request: {}
+docs: Simulador (somente Admin, Nbs:Go:SimulatorEnabled=true; não chama o NBS nem grava)
