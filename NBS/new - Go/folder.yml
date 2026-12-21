@@ -1,0 +1,22 @@
+info:
+  name: new - Go
+  type: folder
+  seq: 5
+
+request:
+  auth:
+    type: basic
+    username: "{{nbsGoUser}}"
+    password: "{{nbsGoPass}}"
+  variables:
+    - name: nbsGoUrl
+      value: http://10.30.20.19:9669/aguia-branca/dns1
+    - name: nbsGoUser
+      value: nbs
+    - name: nbsGoPass
+      value: nbsTM
+
+docs: |-
+  NBS Go (go-drive/*). Todas as requests da pasta herdam o Basic acima (auth: inherit) e a URL base {{nbsGoUrl}}.
+  Para trocar host, usuario ou senha, altere as variaveis da pasta (nbsGoUrl, nbsGoUser, nbsGoPass).
+  O mesmo valor vai em Nbs:Go:ApiUrl do appsettings.json da API.
