@@ -16,21 +16,21 @@ http:
     data: |-
       {
         "codEmpresa": 30,
-        "codCliente": 89039016810,
+        "codCliente": 83827867827,
         "usuarioResponsavel": "GODRIVE",
-        "dataBaixa": "2027-08-10",
-        "numeroFatura": "98772",
+        "dataBaixa": "2026-12-22",
+        "dataFimUso": "2026-12-22",
+        "dataEmissao": "2026-12-22",
+        "numeroFatura": "20018226",
         "tipoFatura": "GD",
-        "controleVenda": 20015433,
+        "controleVenda": 20018226,
         "serieVenda": "GD",
         "tipoComp": "R01",
-        "dataEmissao": "2027-01-05",
         "parcela": 8,
         "codOutrosPagrec": null,
         "codServico": 153,
         "codContaCorrente": 10,
         "motivo": "RESCISAO",
-        "dataFimUso": "2027-08-10",
         "destinoSaldoAdiantamento": "DEVOLVER"
       }
   auth: inherit

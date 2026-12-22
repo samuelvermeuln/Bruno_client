@@ -1,0 +1,42 @@
+info:
+  name: "alteracao-contrato-titulo - veiculo "
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://10.30.20.19:9669/aguia-branca/dns1/go-drive/alteracao-contrato-titulo
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "codEmpresa": 30,
+        "codCliente": 57998360658,
+        "tipo": "C",
+        "numeroContrato": 18217,
+        "serieContrato": "01",
+        "numeroContratoExt": "94d38a23-70d0-41b4-bcad-6de70fe2d697",
+        "observacaoFinan": "Placa UJE7H69, Chassi LC0C74C47T5015445",
+        "usuarioResponsavel": "GODRIVE",
+        "dataAlt": "2026-12-22",
+        "parcelasAlt": [],
+        "chassi": "LC0C74C47T5015445",
+        "ncm": "87036000",
+        "descricaoVeic": "BYD SONG PRO GL"
+      }
+  auth:
+    type: basic
+    username: nbs
+    password: nbsTM
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
