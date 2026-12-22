@@ -1,0 +1,74 @@
+info:
+  name: finaliza-contrato
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{nbsGoUrl}}/go-drive/finaliza-contrato"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "codEmpresa": 30,
+        "codCliente": 89039016810,
+        "usuarioResponsavel": "GODRIVE",
+        "dataBaixa": "2027-08-10",
+        "numeroFatura": "98772",
+        "tipoFatura": "GD",
+        "controleVenda": 20015433,
+        "serieVenda": "GD",
+        "tipoComp": "R01",
+        "dataEmissao": "2027-01-05",
+        "parcela": 8,
+        "codOutrosPagrec": null,
+        "codServico": 153,
+        "codContaCorrente": 10,
+        "motivo": "RESCISAO",
+        "dataFimUso": "2027-08-10",
+        "destinoSaldoAdiantamento": "DEVOLVER"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  POST /go-drive/finaliza-contrato (doc GoDrive x NBS, seção 6 "Finalizar contrato"). Chama o NBS Go direto, com o Basic da pasta. ENVIA DE VERDADE.
+
+  Finaliza (ou rescinde) o contrato e encerra as parcelas futuras. O corpo é UM objeto (não é lista).
+
+  Campos obrigatórios:
+  - codEmpresa: empresa no NBS.
+  - codCliente: cliente no NBS (precisa existir).
+  - usuarioResponsavel: usuário NBS responsável (GODRIVE).
+  - dataBaixa: data da baixa (AAAA-MM-DD).
+  - numeroFatura: fatura no contas a receber, SEMPRE texto.
+  - tipoFatura: tipo da fatura (ex.: GD).
+  - tipoComp: código de operação de baixa (R01 recebimento, RC1 cheque, RC2 adiantamento, RC5 cartão, RC6 compensação automática de adiantamento, NEG negociação, RP1 perda). Em produção: NEG, R01 e RC2.
+  - codServico: código do serviço de locação no NBS.
+
+  Campos opcionais:
+  - controleVenda / serieVenda: o numeroContrato e a serieContrato devolvidos na criação do contrato (modelo novo).
+  - dataEmissao: emissão da fatura (AAAA-MM-DD). parcela: número da parcela da fatura.
+  - codOutrosPagrec, codOutrosPagrec2, codOutrosPagrec3, codOutrosPagrec4: códigos de outros pagamentos/recebimentos.
+  - codContaCorrente: conta corrente do financeiro.
+
+  Campos novos:
+  - motivo: FINALIZACAO ou RESCISAO. Ausente = FINALIZACAO. A multa rescisória NÃO vai aqui: vai pela criação de contrato com tipoEvento = MR.
+  - dataFimUso: último dia de uso do veículo (AAAA-MM-DD). Decide manter, substituir ou cancelar a NFS-e da parcela em curso. Ausente = dataBaixa.
+  - destinoSaldoAdiantamento: DEVOLVER ou RETER_MULTA. Obrigatório quando o contrato tem saldo de adiantamento; sem ele o NBS recusa com "Contrato com saldo de adiantamento de R$ [SALDO]: devolver ou compensar pelo SisFin antes de finalizar."
+
+  Resposta 200: data.idEvento (FINALIZACAO-<empresa>-<id>), data.parcelas[] com parcela, codParcelaExt e acao (EXCLUIDA, MANTIDA, SUBSTITUIDA, CANCELADA_NFSE, PENDENTE_FISCAL) e data.adiantamento com saldoDevolvido e saldoRetido.
+  Erros: 400 com "errors" (ex.: "codCliente: não deve ser nulo") ou recusa de negócio (ex.: "Fatura 98772 não pertence ao contrato 20015433.").
+
+  Para finalizar sem rescisão: troque "motivo" para "FINALIZACAO" ou remova o campo, e remova destinoSaldoAdiantamento se o contrato não tem saldo.

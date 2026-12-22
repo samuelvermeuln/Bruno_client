@@ -1,0 +1,60 @@
+info:
+  name: manual - alteracao-contrato-titulo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/Nbs/manual/alteracao-contrato-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "contrato": "21666",
+        "todasEmAberto": true,
+        "vencimento": "2027-03-10"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5500
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Altera o contrato no NBS Go e mostra aqui a resposta do NBS, inclusive o erro. ENVIA DE VERDADE.
+
+  Chama a API (não o NBS direto): usa {{baseUrl}} e o {{token}} do login (GAB/Login). Exige perfil Admin e Nbs:Go:SimulatorEnabled = true na API (senão 404).
+
+  Campos do corpo (só contrato é obrigatório):
+  - contrato: número do contrato no GoSystem (o da tela) ou o id (GUID) do contrato/solicitação.
+  - todasEmAberto: true envia de uma vez TODAS as parcelas em aberto (não pagas) dos pagamentos recorrentes do contrato (cartão recorrente e boleto à prazo), cada uma com o vencimento atual do GoSystem, a menos que você escolha a data com diaVencimento ou vencimento (abaixo). É o que as telas de alterar dia/data da recorrência modificam. O GoSystem não guarda a data antiga, então vão todas as em aberto; o NBS ignora as que não mudam e as com NFS-e autorizada (veja qtdParcelasAlteradas na resposta).
+  - diaVencimento: só com todasEmAberto. Novo dia do mês (1 a 31) de todas as parcelas em aberto, mantendo o mês de cada uma (mês curto = último dia). É a tela "Dia de cobrança". Ex.: 30 -> 2027-01-30, 2027-02-28...
+  - vencimento (com todasEmAberto): data da próxima parcela em aberto; as seguintes acompanham, deslocadas pelos meses de diferença e mantendo o dia da recorrência (mesmo mês = só a próxima muda). É a tela "Data da próxima cobrança". Não use junto com diaVencimento.
+  - Com diaVencimento/vencimento não há ajuste de fim de semana nem prazo mínimo de boleto: a data que você escolheu é a que vai. Para datas diferentes parcela a parcela, use parcelasAlt.
+  - paymentId: com todasEmAberto, limita a um pagamento do contrato.
+  - numParcela + vencimento: só uma parcela e o novo vencimento (AAAA-MM-DD), sem todasEmAberto. numParcela ausente = 1.
+  - codFormaCobranca: forma de cobrança das parcelas. Ausente = 187 (o mesmo do job de vencimentos).
+  - parcelasAlt: lista escolhida à mão, [{ "numParcela": 3, "vencimento": "2027-03-15", "codFormaCobranca": 187 }]. Quando informada, todasEmAberto, numParcela e vencimento são ignorados.
+  - dataAlt: data da alteração (AAAA-MM-DD). Ausente = hoje.
+  - observacaoFinan: texto gravado no financeiro.
+  - chassi, ncm (8 dígitos), descricaoVeic: o NBS troca o veículo das parcelas sem NFS-e autorizada.
+
+  Resposta:
+  - 200: o NBS aceitou. Veja idEvento e qtdParcelasAlteradas.
+  - 400: o NBS recusou (ou o dado enviado é inválido). "erro" traz message e errors do NBS; "respostaNbs" traz o corpo original.
+  - 502: o NBS não respondeu (timeout, rede). "erro" explica.
+  - Em todos os casos, "requisicao" mostra o corpo exato enviado e "avisos" lista o que o sistema assumiu (parcela 1, forma 187...).
+  - Nada é gravado na fila de sincronização; só o histórico de integração e, em erro, o log de erros do NBS.

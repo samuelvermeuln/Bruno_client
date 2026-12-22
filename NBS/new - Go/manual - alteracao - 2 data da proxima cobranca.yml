@@ -1,0 +1,45 @@
+info:
+  name: manual - alteracao - 2 data da proxima cobranca
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/Nbs/manual/alteracao-contrato-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "contrato": "21666",
+        "todasEmAberto": true,
+        "vencimento": "2027-03-10"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5500
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  MODELO 2 - Data da próxima cobrança (tela "Data da próxima cobrança"). ENVIA DE VERDADE.
+
+  A próxima parcela em aberto vai para 2027-03-10. As seguintes andam o mesmo número de meses, mantendo o dia da recorrência.
+  Ex. (recorrência dia 25, próxima parcela era 2027-01-25): 2027-01-25 -> 2027-03-10, 2027-02-25 -> 2027-04-25, 2027-03-25 -> 2027-05-25.
+  Se a nova data cair no mesmo mês da atual, só a próxima parcela muda.
+
+  Troque "contrato" e "vencimento" (AAAA-MM-DD).
+  Opcional: "paymentId" limita a um pagamento do contrato.
+  Não use junto com "diaVencimento".

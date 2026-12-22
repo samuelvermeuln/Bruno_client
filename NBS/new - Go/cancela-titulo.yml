@@ -1,0 +1,56 @@
+info:
+  name: cancela-titulo
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{nbsGoUrl}}/go-drive/cancela-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      [
+        {
+          "codEmpresa": 30,
+          "usuarioResponsavel": "GODRIVE",
+          "codCliente": 89039016810,
+          "numeroFatura": "98780",
+          "parcela": 1,
+          "tipoFatura": "GD",
+          "dataEmissao": "2027-03-02"
+        }
+      ]
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  POST /go-drive/cancela-titulo (doc GoDrive x NBS, seção 7 "Cancelar título", CancelarContratoDto). Chama o NBS Go direto, com o Basic da pasta. ENVIA DE VERDADE.
+
+  O corpo é uma LISTA: cada item cancela uma parcela de uma fatura. Para cancelar mais parcelas, repita o item com outro "parcela".
+
+  Campos (todos obrigatórios, exceto parcela):
+  - codEmpresa: empresa no NBS (30 = a usada nas demais requests).
+  - usuarioResponsavel: usuário NBS responsável (GODRIVE).
+  - codCliente: código do cliente no NBS (precisa existir).
+  - numeroFatura: número da fatura no contas a receber, SEMPRE texto. Vem do que o NBS devolveu na criação do contrato/título.
+  - tipoFatura: tipo da fatura (ex.: GD). Também vem da resposta da criação.
+  - parcela: número da parcela da fatura.
+  - dataEmissao: data de emissão da fatura (AAAA-MM-DD).
+
+  Regras:
+  - Parcela que já tem NFS-e emitida NÃO é cancelada aqui: use o estorno (/go-drive/estorno).
+  - Reenvio é idempotente por numeroFatura + tipoFatura + parcela: já cancelado devolve sucesso com a situação atual.
+
+  Resposta 200: { "success": true, "message": "Título cancelado.", "data": [ { "numeroFatura": "98780", "tipoFatura": "GD", "parcela": 1, "idEvento": "CANCTITULO-30-5" } ] }. O idEvento é o que o GoSystem guarda.
+  Erros: 400 com "errors" (ex.: "codCliente: não deve ser nulo") ou "message" de recusa de negócio (ex.: "Fatura 98772 não pertence ao contrato 20015433.").

@@ -1,0 +1,44 @@
+info:
+  name: manual - alteracao - 3 datas escolhidas por parcela
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/Nbs/manual/alteracao-contrato-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "contrato": "21666",
+        "parcelasAlt": [
+          { "numParcela": 2, "vencimento": "2027-01-12" },
+          { "numParcela": 3, "vencimento": "2027-02-20" },
+          { "numParcela": 4, "vencimento": "2027-03-05" }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5500
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  MODELO 3 - Uma data diferente para cada parcela. ENVIA DE VERDADE.
+
+  Você escolhe o número da parcela e o vencimento de cada uma (AAAA-MM-DD). Só vão essas parcelas, com as datas exatas informadas.
+  Cada item aceita também "codFormaCobranca" (ausente = 187).
+  Quando "parcelasAlt" é informado, todasEmAberto, numParcela, vencimento e diaVencimento são ignorados.

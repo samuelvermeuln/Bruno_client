@@ -1,0 +1,40 @@
+info:
+  name: manual - alteracao - 4 uma parcela
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/Nbs/manual/alteracao-contrato-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "contrato": "21666",
+        "numParcela": 2,
+        "vencimento": "2027-01-18"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5500
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  MODELO 4 - Só uma parcela. ENVIA DE VERDADE.
+
+  A parcela 2 vai para 2027-01-18. "numParcela" ausente = 1.
+  Sem "todasEmAberto".

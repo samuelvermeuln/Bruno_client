@@ -1,0 +1,44 @@
+info:
+  name: manual - alteracao - 1 dia de cobranca
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/Nbs/manual/alteracao-contrato-titulo"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "contrato": "21666",
+        "todasEmAberto": true,
+        "diaVencimento": 30
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5500
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  MODELO 1 - Dia de cobrança (tela "Dia de cobrança"). ENVIA DE VERDADE.
+
+  Todas as parcelas em aberto, da atual em diante, vão para o dia 30 do próprio mês (mês curto = último dia).
+  Ex.: 2027-01-25 -> 2027-01-30, 2027-02-25 -> 2027-02-28.
+
+  Troque "contrato" (número do GoSystem ou GUID) e "diaVencimento" (1 a 31).
+  Opcional: "paymentId" limita a um pagamento do contrato.
+  Não use junto com "vencimento".
