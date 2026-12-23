@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: "{{nbsGoUrl}}/go-drive/cancela-titulo"
+  url: http://10.30.20.19:9669/aguia-branca/dns1/go-drive/cancela-titulo
   headers:
     - name: Content-Type
       value: application/json
@@ -18,14 +18,17 @@ http:
         {
           "codEmpresa": 30,
           "usuarioResponsavel": "GODRIVE",
-          "codCliente": 89039016810,
-          "numeroFatura": "98780",
+          "codCliente": 2156265593,
+          "numeroFatura": "20018239",
           "parcela": 1,
-          "tipoFatura": "GD",
-          "dataEmissao": "2027-03-02"
+          "tipoFatura": "DI",
+          "dataEmissao": "2026-12-23"
         }
       ]
-  auth: inherit
+  auth:
+    type: basic
+    username: nbs
+    password: nbsTM
 
 settings:
   encodeUrl: true

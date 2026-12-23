@@ -17,23 +17,23 @@ http:
       {
         "codEmpresa": 30,
         "codServico": 153,
-        "codCliente": 89039016810,
+        "codCliente": 2156265593,
         "codGrupoNatureza": "10",
         "usuarioResponsavel": "GODRIVE",
         "naturezaServico": 5933,
-        "nomeCliente": "Mariana Fernanda Esther Araújo teste",
-        "dataContrato": "2026-12-01",
+        "nomeCliente": "DANIEL DE OLIVEIRA PIZZIOLO teste",
+        "dataContrato": "2026-12-23",
         "duracaoContrato": 12,
-        "numeroContratoExt": "b8fbee55-74b3-4057-a233-76177b9cc5b8",
-        "valorContrato": 39480.00,
-        "valorMensal": 3290.00,
-        "observacao": "Placa UNN1J17, Chassi 9BRAD8AF9T3025730",
+        "numeroContratoExt": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+        "valorContrato": 49080.00,
+        "valorMensal": 4090.00,
+        "observacao": "Placa UJE7H69, Chassi LC0C74C47T5015445",
         "mesInicio": "2026-12-01",
         "mesFim": "2027-11-01",
         "formaPagamento": [
           {
             "codFormaPgto": 3226,
-            "valor": 39480.00,
+            "valor": 49080.00,
             "observacao": "Cartão de Crédito Recorrente",
             "codCondPgto": 0,
             "codFormaCobranca": 187,
@@ -41,105 +41,105 @@ http:
               {
                 "codFormaPgto": 3226,
                 "numParcela": 1,
-                "valor": 3290.00,
-                "vencimento": "2026-12-22",
-                "codParcelaExt": "13d96691-cce2-4d28-976a-809d19a82a01",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2026-12-24",
+                "codParcelaExt": "aae38bc1-7bc0-42bb-8921-064c5deac491",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 2,
-                "valor": 3290.00,
-                "vencimento": "2027-01-22",
-                "codParcelaExt": "d18b3ead-867c-437b-84f6-7c28984ae8cc",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-01-24",
+                "codParcelaExt": "55ff55ff-89a3-4b97-b434-33ea7d0643a1",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 3,
-                "valor": 3290.00,
-                "vencimento": "2027-02-22",
-                "codParcelaExt": "1afae50d-e7a4-4571-a399-c276723e2adb",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-02-24",
+                "codParcelaExt": "84b54369-a9c2-4bb6-8aed-64e178a0471a",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 4,
-                "valor": 3290.00,
-                "vencimento": "2027-03-22",
-                "codParcelaExt": "956d2d19-aee5-442f-bc77-240a1d0e9401",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-03-24",
+                "codParcelaExt": "e9c1711a-de7a-4353-a181-111a3d11e4b6",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 5,
-                "valor": 3290.00,
-                "vencimento": "2027-04-22",
-                "codParcelaExt": "d351a735-2f71-44f7-934c-68d4e2f76dda",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-04-24",
+                "codParcelaExt": "4c0b67e3-57f5-4281-b50e-c7f74afdaf8b",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 6,
-                "valor": 3290.00,
-                "vencimento": "2027-05-22",
-                "codParcelaExt": "9eead050-b1c8-43de-8128-a60eee5b384c",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-05-24",
+                "codParcelaExt": "32f1e848-9769-4df2-8929-37a0d078fb84",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 7,
-                "valor": 3290.00,
-                "vencimento": "2027-06-22",
-                "codParcelaExt": "96ecf6d5-6738-4dc5-aa80-bb09c989cd48",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-06-24",
+                "codParcelaExt": "bd317d2a-8d2a-4f97-bddc-57b026f1a232",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 8,
-                "valor": 3290.00,
-                "vencimento": "2027-07-22",
-                "codParcelaExt": "f8138040-a422-4c2d-b155-a1710587f87b",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-07-24",
+                "codParcelaExt": "44b1daca-335f-4f03-a0d4-0c1ccf4f447c",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 9,
-                "valor": 3290.00,
-                "vencimento": "2027-08-22",
-                "codParcelaExt": "d6fda8cb-37d2-4727-a645-cb86627d2054",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-08-24",
+                "codParcelaExt": "7f50c8ec-699f-49dd-96fc-611b2b7d62f9",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 10,
-                "valor": 3290.00,
-                "vencimento": "2027-09-22",
-                "codParcelaExt": "bca79b55-d6fd-43dc-a5bf-7c7b607b2560",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-09-24",
+                "codParcelaExt": "26837d68-8776-41b3-9348-dd36700525b6",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 11,
-                "valor": 3290.00,
-                "vencimento": "2027-10-22",
-                "codParcelaExt": "80bfd60b-e2a6-4324-917e-0a96e68bca4e",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-10-24",
+                "codParcelaExt": "d945b83c-6a8b-4276-8995-995cc28443e9",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               },
               {
                 "codFormaPgto": 3226,
                 "numParcela": 12,
-                "valor": 3290.00,
-                "vencimento": "2027-11-22",
-                "codParcelaExt": "8d736540-5f86-4ac9-8e3e-c5de8839a946",
-                "codParcelaFonteExt": "e5a7b537-4377-473d-ae31-24d3c889a051"
+                "valor": 4090.00,
+                "vencimento": "2027-11-24",
+                "codParcelaExt": "6bd374db-da84-4012-b908-035768611932",
+                "codParcelaFonteExt": "26ebebd6-a173-4269-a36b-f6a8489543d1"
               }
             ]
           }
         ],
-        "chassi": "9BRAD8AF9T3025730",
-        "ncm": "87032210",
-        "descricaoVeic": "YARIS CROSS XR"
+        "chassi": "LC0C74C47T5015445",
+        "ncm": "87036000",
+        "descricaoVeic": "BYD SONG PRO GL"
       }
   auth:
     type: basic
