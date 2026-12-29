@@ -2,16 +2,65 @@ info:
   name: GET exclui-baixa
   type: http
   seq: 8
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/exclui-baixa/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/exclui-baixa/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET exclui-baixa/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/exclui-baixa. Não chama o NBS e não grava nada. Parte dos registros de cancelamento de baixa do contrato (TrackingSyncNbs CancelWriteOffPayment), criados quando um pagamento é estornado no GoDrive.
+
+  Resposta esperada (HTTP 200)
+  {
+    "operacao": "exclui-baixa",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/exclui-baixa",
+        "body": [
+          {
+            "codEmpresa": 30,
+            "usuarioResponsavel": "GODRIVE",
+            "codCliente": 2156265593,
+            "numeroFatura": "98766",
+            "tipoFatura": "GD",
+            "dataBaixa": "2026-12-08",
+            "tipoOperacao": "R01",
+            "contaCorrente": 444,
+            "parcela": 2,
+            "lancamento": 555,
+            "dataEmissao": "2026-12-01",
+            "dataLanc": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "avisos": []
+  }
+  Observe: o corpo é uma LISTA (um item por baixa a excluir).
+
+  O que o QA valida
+  - Um item por baixa cancelada, com numeroFatura (texto), tipoFatura e parcela da baixa original.
+  - lancamento = número do lançamento financeiro devolvido pelo NBS na baixa; dataLanc e dataBaixa = datas da baixa original.
+  - tipoOperacao = R01; contaCorrente = 5 para boleto à vista e 444 para os demais.
+  - Baixa de parcela com NFS-e emitida não é desfeita por aqui: o desfazimento é pelo estorno (go-drive/estorno).
+
+  avisos possíveis
+  - "Nenhum registro de cancelamento de baixa (CancelWriteOffPayment) para este contrato. Ele é criado quando uma baixa é cancelada no GoDrive."
+  - "Registro <id> já sincronizado com o NBS (o job real não o reenviaria)."
+  - "Registro <id> ignorado: <motivo>" (ex.: baixa sem lançamento).
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Baixa excluída.", "data": [ { "numeroFatura": "98766", "tipoFatura": "GD", "parcela": 2, "idEvento": "EXCBAIXA-30-9" } ] }

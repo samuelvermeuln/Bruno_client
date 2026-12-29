@@ -2,16 +2,73 @@ info:
   name: GET reajuste-contrato
   type: http
   seq: 6
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/reajuste-contrato/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/reajuste-contrato/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET reajuste-contrato/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/reajuste-contrato (PUT). Não chama o NBS e não grava nada. Usa o último reajuste de IPCA registrado no histórico do lote.
+
+  Resposta esperada (HTTP 200)
+  {
+    "operacao": "reajuste-contrato",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "PUT",
+        "endpoint": "go-drive/reajuste-contrato",
+        "body": {
+          "codEmpresa": 30,
+          "codCliente": 2156265593,
+          "usuarioResponsavel": "GODRIVE",
+          "dataReajuste": "2026-12-28",
+          "numeroFatura": "98771",
+          "tipoFatura": "GD",
+          "controleVenda": 20015433,
+          "serieVenda": "GD",
+          "valorReajuste": 50.0,
+          "tipoComp": "NEG",
+          "codOutrosPagrec": 380,
+          "observacao": "Reajuste IPCA",
+          "codNaturezaRec": 30,
+          "parcelaAjuste": 7,
+          "dataEmissao": "2026-01-05",
+          "codCCorrente": 3,
+          "parcelas": [
+            { "Parcela": 7, "valor": 4140.0, "vencimento": "2027-07-24", "codFormaCobranca": 187, "codParcelaExt": "<guid da parcela>" },
+            { "Parcela": 8, "valor": 4140.0, "vencimento": "2027-08-24", "codFormaCobranca": 187, "codParcelaExt": "<guid da parcela>" }
+          ]
+        }
+      }
+    ],
+    "avisos": [
+      "Valor do reajuste lido do último histórico de reajuste do lote: de 4090.00 para 4140.00."
+    ]
+  }
+  Atenção: no array parcelas o campo é "Parcela" com P maiúsculo (como está na doc do NBS); o resto é minúsculo.
+
+  O que o QA valida
+  - chamadas tem 1 item e o método é PUT (não POST).
+  - valorReajuste = novo valor - valor antigo (o aviso mostra de/para).
+  - parcelaAjuste = primeira parcela reajustada; parcelas só traz as restantes a partir dela, com o valor já reajustado.
+  - parcelas[].codParcelaExt = guid de cada parcela; vencimentos mantidos.
+  - numeroFatura/tipoFatura = os da fatura reajustada.
+
+  Erros possíveis
+  - 400 "O lote não tem histórico de reajuste contratual. Registre o reajuste de IPCA antes de simular."
+  - 400 "Lote da assinatura não encontrado para o contrato".
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "CONTRATO REAJUSTADO", "data": [ { "nrFaturaReajuste": "98790", "tipoFaturaReajuste": "GD", "nrLoteProgramado": 3321, "anoMesIni": "2027-07-01", "anoMesFim": "2027-12-01", "valorMensal": 4140.0, "idEvento": "REAJUSTE-30-17", "parcelas": [ { "parcela": 7, "codParcelaExt": "<guid da parcela>", "situacao": "REAJUSTADA", "numeroFatura": "98771", "tipoFatura": "GD" } ] } ] }

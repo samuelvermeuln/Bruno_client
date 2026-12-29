@@ -2,20 +2,75 @@ info:
   name: GET alteracao-contrato-titulo
   type: http
   seq: 2
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/alteracao-contrato-titulo/{{contractId}}?paymentId={{paymentId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/alteracao-contrato-titulo/{{contractId}}?paymentId={{paymentId}}"
   params:
-  - name: paymentId
-    value: '{{paymentId}}'
-    type: query
+    - name: paymentId
+      value: "{{paymentId}}"
+      type: query
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET alteracao-contrato-titulo/{contractId}?paymentId= (com paymentId simula a alteração de vencimentos)
+
+docs: |-
+  SIMULADOR go-drive/alteracao-contrato-titulo. Não chama o NBS e não grava nada.
+
+  Como usar
+  - {{contractId}}: id (GUID) do contrato ou da solicitação.
+  - paymentId (query, opcional): com ele simula a alteração de vencimentos do pagamento recorrente; sem ele, só a observação financeira (parcelasAlt vazio). Para enviar de verdade um vencimento escolhido, use a rota manual da pasta "new - Go".
+
+  Resposta esperada com paymentId (HTTP 200)
+  {
+    "operacao": "alteracao-contrato-titulo",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/alteracao-contrato-titulo",
+        "body": {
+          "codEmpresa": 30,
+          "codCliente": 2156265593,
+          "tipo": "C",
+          "numeroContrato": 20015433,
+          "serieContrato": "GD",
+          "numeroContratoExt": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+          "observacaoFinan": "Alteração de vencimento",
+          "usuarioResponsavel": "GODRIVE",
+          "dataAlt": "2026-12-28",
+          "parcelasAlt": [
+            { "numParcela": 2, "vencimento": "2027-01-24", "codFormaCobranca": 187 },
+            { "numParcela": 3, "vencimento": "2027-02-24", "codFormaCobranca": 187 }
+          ]
+        }
+      }
+    ],
+    "avisos": []
+  }
+
+  Resposta esperada sem paymentId
+  - mesma estrutura, com "parcelasAlt": [] e em avisos: "Sem paymentId: simulando só a alteração da observação financeira (parcelasAlt vazio). Informe ?paymentId= para simular a alteração de vencimentos."
+
+  O que o QA valida
+  - chamadas tem 1 item: POST go-drive/alteracao-contrato-titulo.
+  - numeroContrato e serieContrato = os do contrato no NBS (criação já enviada); numeroContratoExt = id da solicitação.
+  - parcelasAlt: um item por parcela do pagamento, com numParcela, vencimento (AAAA-MM-DD) e codFormaCobranca 187.
+  - Em lote com entrada + recorrência, as parcelas da recorrência saem com número + 1 (a entrada é a parcela 1).
+  - Vencimento já passado sai trocado por uma data futura (hoje + n dias).
+  - Chassi, ncm e descricaoVeic só aparecem em troca de veículo, não aqui.
+
+  avisos possíveis
+  - "Nada a enviar: a fatura do contrato ainda não tem tipo/número no NBS (o contrato não foi criado no NBS)." (chamadas vazio)
+  - 400 "Pagamento não encontrado" / "Pagamento não encontrado no lote".
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Contrato alterado.", "data": { "idEvento": "ALTERACAO-30-88", "qtdParcelasAlteradas": 2 } }

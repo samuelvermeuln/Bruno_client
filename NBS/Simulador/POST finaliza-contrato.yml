@@ -2,12 +2,13 @@ info:
   name: POST finaliza-contrato
   type: http
   seq: 3
+
 http:
   method: POST
-  url: '{{baseUrl}}/v1/Nbs/simulador/finaliza-contrato/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/finaliza-contrato/{{contractId}}"
   headers:
-  - name: Content-Type
-    value: application/json
+    - name: Content-Type
+      value: application/json
   body:
     type: json
     data: |-
@@ -20,11 +21,72 @@ http:
       }
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: 'POST finaliza-contrato/{contractId} (type: 1 todas em aberto, 2 só a vencer, 3 a partir da parcela)'
+
+docs: |-
+  SIMULADOR go-drive/finaliza-contrato. Não chama o NBS e não grava nada. O corpo é o mesmo do modal "Finalizar Contrato NBS".
+
+  Corpo
+  - type: 1 = todas as parcelas em aberto (inclusive vencidas); 2 = apenas parcelas a vencer; 3 = a partir de uma parcela (exige startInstallment).
+  - startInstallment: número da parcela (só com type 3).
+  - paymentId: pagamento escolhido (usado no type 3 para saber se é entrada).
+  - shouldDoManualFinish: true não chama o NBS (só registra histórico).
+
+  Resposta esperada (HTTP 200)
+  {
+    "operacao": "finaliza-contrato",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/finaliza-contrato",
+        "body": {
+          "codEmpresa": 30,
+          "codCliente": 2156265593,
+          "usuarioResponsavel": "GODRIVE",
+          "dataBaixa": "2026-12-28",
+          "numeroFatura": "20015433",
+          "tipoFatura": "GD",
+          "controleVenda": 20015433,
+          "serieVenda": "GD",
+          "tipoComp": "R01",
+          "dataEmissao": "2026-01-05",
+          "parcela": 1,
+          "codOutrosPagrec": 380,
+          "codOutrosPagrec2": 380,
+          "codOutrosPagrec3": 380,
+          "codOutrosPagrec4": 0,
+          "codServico": 153,
+          "codContaCorrente": 444,
+          "motivo": "RESCISAO",
+          "dataFimUso": "2026-12-20"
+        }
+      }
+    ],
+    "avisos": []
+  }
+
+  O que o QA valida (o único campo que muda entre as opções é "parcela")
+  - type 1: parcela = 1.
+  - type 2: parcela = primeira parcela com vencimento de hoje em diante (recorrente / boleto a prazo). Lote com entrada + recorrência: soma +1. Sem parcela futura: 400 "Nenhuma parcela aberta não vencida foi encontrada".
+  - type 3: parcela = startInstallment (+1 se o lote mistura entrada e recorrência e o paymentId não é uma entrada). Sem startInstallment: 400 "Número da parcela é obrigatório".
+  - motivo = "RESCISAO" só quando o contrato está Rescindido; em Finalizado o campo não aparece (NBS assume FINALIZACAO).
+  - dataFimUso = data de devolução do carro (AAAA-MM-DD).
+  - numeroFatura e controleVenda = número do contrato (ou da última fatura de reajuste); tipoComp R01; codEmpresa 30.
+  - destinoSaldoAdiantamento não é enviado hoje.
+
+  avisos possíveis
+  - shouldDoManualFinish = true: chamadas vazio e "Finalização manual: o GoSystem apenas registra o histórico e não chama o NBS."
+  - 400 "Lote da assinatura não encontrado para o contrato".
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Contrato finalizado.", "data": { "idEvento": "FINALIZACAO-30-41", "parcelas": [ { "parcela": 5, "codParcelaExt": "P-000123-05", "acao": "MANTIDA" }, { "parcela": 6, "codParcelaExt": "P-000123-06", "acao": "EXCLUIDA" } ], "adiantamento": { "saldoDevolvido": 0.0, "saldoRetido": 0.0 } } }
+  acao: EXCLUIDA, MANTIDA, SUBSTITUIDA, CANCELADA_NFSE ou PENDENTE_FISCAL. Contrato com saldo de adiantamento é recusado pelo NBS.

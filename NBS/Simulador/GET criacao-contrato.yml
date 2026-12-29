@@ -2,16 +2,87 @@ info:
   name: GET criacao-contrato
   type: http
   seq: 1
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/criacao-contrato/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/criacao-contrato/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET criacao-contrato/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/criacao-contrato. Não chama o NBS e não grava nada: devolve o que seria enviado.
+
+  Como usar
+  - {{contractId}}: id (GUID) do contrato OU da solicitação (CarRequest). Admin + Nbs:Go:SimulatorEnabled = true (senão 404).
+
+  Resposta esperada (HTTP 200)
+  {
+    "operacao": "criacao-contrato",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/criacao-contrato",
+        "body": {
+          "codEmpresa": 30,
+          "codServico": 153,
+          "codCliente": 2156265593,
+          "codGrupoNatureza": "10",
+          "usuarioResponsavel": "GODRIVE",
+          "naturezaServico": 5933,
+          "nomeCliente": "NOME DO CLIENTE",
+          "dataContrato": "2026-12-23",
+          "duracaoContrato": 12,
+          "numeroContratoExt": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+          "valorContrato": 49080.00,
+          "valorMensal": 4090.00,
+          "observacao": "Placa UJE7H69, Chassi LC0C74C47T5015445",
+          "mesInicio": "2026-12-01",
+          "mesFim": "2027-11-01",
+          "formaPagamento": [
+            {
+              "codFormaPgto": 3226,
+              "valor": 49080.00,
+              "observacao": "Cartão de Crédito Recorrente",
+              "codCondPgto": 0,
+              "codFormaCobranca": 187,
+              "parcelas": [
+                { "codFormaPgto": 3226, "numParcela": 1, "valor": 4090.00, "vencimento": "2026-12-24", "codParcelaExt": "<guid da parcela>", "codParcelaFonteExt": "<guid do pagamento>" },
+                { "codFormaPgto": 3226, "numParcela": 2, "valor": 4090.00, "vencimento": "2027-01-24", "codParcelaExt": "<guid da parcela>", "codParcelaFonteExt": "<guid do pagamento>" }
+              ]
+            }
+          ],
+          "chassi": "LC0C74C47T5015445",
+          "ncm": "87036000",
+          "descricaoVeic": "BYD SONG PRO GL"
+        }
+      }
+    ],
+    "avisos": []
+  }
+  (parcelas 3 a 12 seguem o mesmo padrão: uma por mês, numParcela crescente)
+
+  O que o QA valida
+  - chamadas tem 1 item: POST go-drive/criacao-contrato.
+  - numeroContratoExt = id da solicitação; codCliente = cliente do contrato; codEmpresa 30.
+  - valorMensal x duracaoContrato = valorContrato; formaPagamento[].parcelas tem uma parcela por mês, na ordem, com vencimento correto.
+  - Cada parcela tem codParcelaExt (guid da parcela) e codParcelaFonteExt (guid do pagamento).
+  - chassi preenchido; ncm (8 dígitos) e descricaoVeic só aparecem quando o modelo do carro tem NCM.
+  - dataContrato, mesInicio e mesFim no formato AAAA-MM-DD.
+
+  avisos possíveis
+  - "Contrato com status de assinatura '<status>': no fluxo real o contrato só é enviado ao NBS depois de assinado (Finish/Completed)."
+  - "Cliente sem código no NBS (IdNbs): ... Na simulação foi usado 0."
+  - 400 "A solicitação não possui plano de quilometragem".
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Contrato incluído.", "data": [ { "numeroContrato": 20015433, "serieContrato": "GD", "idEvento": "CONTRATO-30-154", "complementoContrato": 0, "modelo": "C", "parcelas": [ { "parcela": 1, "valorParcela": 4090.0, "dataVencimento": "2026-12-24", "codParcelaExt": "<guid>", "numeroFatura": "98765", "tipoFatura": "GD", "statusNfse": null } ] } ] }

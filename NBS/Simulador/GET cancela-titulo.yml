@@ -2,16 +2,76 @@ info:
   name: GET cancela-titulo
   type: http
   seq: 7
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/cancela-titulo/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/cancela-titulo/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET cancela-titulo/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/cancela-titulo (e go-drive/estorno quando a parcela já tem NFS-e). Não chama o NBS e não grava nada. Parte dos registros de cancelamento de título do contrato (TrackingSyncNbs CancelTitleFromGoDrive), criados ao cancelar cobrança avulsa e ao isentar multa rescisória/prorrogação.
+
+  Resposta esperada (HTTP 200)
+  {
+    "operacao": "cancela-titulo",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/cancela-titulo",
+        "body": [
+          {
+            "codEmpresa": 30,
+            "usuarioResponsavel": "GODRIVE",
+            "codCliente": 2156265593,
+            "numeroFatura": "98780",
+            "parcela": 1,
+            "tipoFatura": "GD",
+            "dataEmissao": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/estorno",
+        "body": {
+          "codEmpresa": 30,
+          "numeroFatura": "98781",
+          "tipoFatura": "GD",
+          "parcela": 2,
+          "motivo": "Cancelamento da cobrança",
+          "usuarioSolicitante": "GODRIVE",
+          "numeroContrato": 20015433,
+          "serieContrato": "GD",
+          "complementoContrato": 1,
+          "codParcelaExt": "<guid da parcela>"
+        }
+      }
+    ],
+    "avisos": []
+  }
+  Observe: o corpo de cancela-titulo é uma LISTA (um item por parcela). Parcela com NFS-e emitida (OK) vai para go-drive/estorno, uma chamada por parcela; a segunda chamada só aparece nesse caso.
+
+  O que o QA valida
+  - Parcela sem NFS-e: item no cancela-titulo com numeroFatura (texto), tipoFatura, parcela e dataEmissao da fatura devolvida pelo NBS na criação.
+  - Parcela com NFS-e OK: nenhuma entrada em cancela-titulo para ela; sai chamada de estorno.
+  - Registros sem fatura completa (dataEmissao, tipo ou número) não saem.
+
+  avisos possíveis
+  - "Nenhum registro de cancelamento de título (CancelTitleFromGoDrive) para este contrato. Ele é criado quando uma cobrança avulsa é cancelada no GoDrive."
+  - "Registro <id> já sincronizado com o NBS (o job real não o reenviaria)."
+  - "<n> registro(s) ignorado(s) por falta de data de emissão, tipo ou número da fatura (o job marca TryCount = 30)."
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Título cancelado.", "data": [ { "numeroFatura": "98780", "tipoFatura": "GD", "parcela": 1, "idEvento": "CANCTITULO-30-5" } ] }
+  Cada item de data[] casa com o item enviado (numeroFatura + tipoFatura + parcela).

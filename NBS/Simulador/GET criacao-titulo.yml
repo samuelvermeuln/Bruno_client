@@ -2,16 +2,70 @@ info:
   name: GET criacao-titulo
   type: http
   seq: 4
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/criacao-titulo/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/criacao-titulo/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET criacao-titulo/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/criacao-titulo. Não chama o NBS e não grava nada. Cobre as fontes avulsas do contrato: infração, km excedente, cobrança avulsa, multa rescisória e prorrogação.
+
+  Resposta esperada (HTTP 200) - uma chamada por título
+  {
+    "operacao": "criacao-titulo",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/criacao-titulo",
+        "body": {
+          "codEmpresa": 30,
+          "codCliente": 2156265593,
+          "numeroContrato": 20015433,
+          "serieContrato": "GD",
+          "complementoContrato": 0,
+          "numeroTitulo": "<id do título no GoSystem>",
+          "codNatureza": 30,
+          "codContbDb": 11201003,
+          "codCustoDb": 105,
+          "codContCr": 31102001,
+          "codCustoCr": 105,
+          "codHp": 140,
+          "histContabil": "Cobrança avulsa contrato 20015433",
+          "tipoFatura": "GD",
+          "usuarioResponsavel": "GODRIVE",
+          "observacao": "Lavagem especial",
+          "valorTitulo": 350.0,
+          "formaPagamento": [
+            { "numParcela": 1, "valorParcela": 350.0, "vencimento": "2027-03-10", "codFormaCobranca": 2, "codParcelaExt": "<guid da parcela>" }
+          ]
+        }
+      }
+    ],
+    "avisos": []
+  }
+  Quando a fonte é Diária Excedente / Km excedente / Prorrogação em contrato do modelo novo, a chamada vira POST go-drive/criacao-contrato com tipoEvento (DI, KM, AD ou MR) em vez de criacao-titulo; confira o campo "endpoint" de cada chamada.
+
+  O que o QA valida
+  - Uma chamada por fonte avulsa ainda sem número no NBS (as já enviadas não aparecem).
+  - valorTitulo = soma de formaPagamento[].valorParcela; vencimento correto; codParcelaExt preenchido.
+  - numeroContrato/serieContrato = os do contrato no NBS.
+  - Infração e franquia: tipoFatura e natureza conforme a fonte.
+
+  avisos possíveis
+  - "Nenhum título ou evento a criar: não há fontes avulsas (...) ou elas já têm número no NBS."
+  - "Lote <id>: não foi possível montar o título: <motivo>".
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Título incluído.", "data": { "idEvento": "TITULO-30-12", "numeroFatura": "98780", "tipoFatura": "GD" } }

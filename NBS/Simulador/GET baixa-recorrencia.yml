@@ -2,16 +2,73 @@ info:
   name: GET baixa-recorrencia
   type: http
   seq: 5
+
 http:
   method: GET
-  url: '{{baseUrl}}/v1/Nbs/simulador/baixa-recorrencia/{{contractId}}'
+  url: "{{baseUrl}}/v1/NbsSimulator/baixa-recorrencia/{{contractId}}"
   auth:
     type: bearer
-    token: '{{token}}'
+    token: "{{token}}"
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
-docs: GET baixa-recorrencia/{contractId}
+
+docs: |-
+  SIMULADOR go-drive/baixa-recorrencia. Não chama o NBS e não grava nada. Usa as fontes pagas e ainda não baixadas do contrato (mesmo critério do job WriteOffPayments).
+
+  Resposta esperada (HTTP 200) - uma chamada por baixa
+  {
+    "operacao": "baixa-recorrencia",
+    "carRequestId": "aad08e16-0916-4ca3-b44f-7bb06db215ad",
+    "contractId": "5f1c0b52-7a0e-4d0e-9a35-0d6a7d1d0c11",
+    "chamadas": [
+      {
+        "metodo": "POST",
+        "endpoint": "go-drive/baixa-recorrencia",
+        "body": {
+          "codEmpresa": 30,
+          "codCliente": 2156265593,
+          "usuarioResponsavel": "GODRIVE",
+          "dataBaixa": "2026-12-28",
+          "numeroFatura": "98766",
+          "tipoFatura": "GD",
+          "controleVenda": 20015433,
+          "serieVenda": "GD",
+          "valorPrincipal": 4090.0,
+          "valorJuros": 0.0,
+          "valorDesconto": 0.0,
+          "valorTotal": 4090.0,
+          "tipoComp": "R01",
+          "dataEmissao": "2026-12-01",
+          "codCCorrente": 444,
+          "observacao": null,
+          "parcelas": [
+            { "parcela": 1, "valorPrincipal": 4090.0, "valorJuros": 0.0, "valorDesconto": 0.0, "valorTotal": 4090.0, "codParcelaExt": "<guid da parcela>" }
+          ],
+          "compensaAdiantamento": [],
+          "cartao": []
+        }
+      }
+    ],
+    "avisos": []
+  }
+
+  O que o QA valida
+  - Uma chamada por fonte paga e não baixada; fontes já baixadas não aparecem.
+  - valorTotal = valorPrincipal + valorJuros - valorDesconto; o mesmo vale por parcela.
+  - parcelas[].codParcelaExt = guid da parcela baixada.
+  - Cartão: cartao[] traz a(s) transação(ões) do cartão; assinatura recorrente pode trazer recorrenciaAdiantamento.
+  - Baixa de lote com juros/desconto: valorJuros e valorDesconto preenchidos.
+  - numeroFatura/tipoFatura/dataEmissao = os da fatura da parcela no NBS.
+
+  avisos possíveis
+  - "Nenhuma fonte paga e ainda não baixada para este contrato (mesmo critério do job de baixa)."
+  - "As fontes pagas não geraram baixa: falta número, série ou data de emissão da fatura no NBS, ou não há parcelas de cartão a baixar."
+
+  Resposta do NBS no envio real (200)
+  { "success": true, "message": "Baixa realizada com sucesso.", "data": { "idEvento": "BAIXAFIN-30-873", "parcelas": [ { "parcela": 1, "codParcelaExt": "<guid da parcela>", "saldo": 0.0, "statusNfse": "OK" } ] } }
+  saldo 0.0 = parcela quitada no NBS; statusNfse: nulo (pendente), OK, ER, RJ ou CA.

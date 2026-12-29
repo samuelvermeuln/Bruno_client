@@ -1,0 +1,80 @@
+info:
+  name: baixa-recorrencia
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://10.30.20.19:9669/aguia-branca/dns1/go-drive/baixa-recorrencia
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "codEmpresa": 30,
+        "codCliente": 2156265593,
+        "usuarioResponsavel": "GODRIVE",
+        "dataBaixa": "2026-12-28",
+        "numeroFatura": "20018240",
+        "tipoFatura": "DI",
+        "controleVenda": 20018240,
+        "serieVenda": "DI",
+        "valorPrincipal": 3590.00,
+        "valorJuros": 0,
+        "valorDesconto": 0,
+        "valorTotal": 3590.00,
+        "tipoComp": "RC2",
+        "dataEmissao": "2026-12-23",
+        "codCCorrente": 444,
+        "observacao": "Godrive",
+        "parcelas": [
+          {
+            "parcela": 1,
+            "valorPrincipal": 3590.00,
+            "valorJuros": 0,
+            "valorDesconto": 0,
+            "valorTotal": 3590.00,
+            "codParcelaExt": "e1866c6a-19d4-44b5-9c09-4e2bf5b2e02a"
+          }
+        ],
+        "recorrenciaAdiantamento": {
+          "tipoAdto": "O",
+          "codNatureza": "4",
+          "dataEntrada": "2026-12-24",
+          "dataVencimento": "2026-12-24",
+          "valorAdiantamento": 3590.00,
+          "numeroDocumento": "20018240",
+          "formaRecebimento": "3",
+          "codClienteEsp": 0,
+          "codClienteDep": 0,
+          "valorEspecie": 0,
+          "valorCheque": 0,
+          "valorCartao": 3590.00,
+          "valorDeposito": 0
+        },
+        "cartao": []
+      }
+  auth:
+    type: basic
+    username: nbs
+    password: nbsTM
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  POST /go-drive/baixa-recorrencia (BxRecorrenciaDto). Chama o NBS Go direto, com o Basic da pasta. ENVIA DE VERDADE.
+
+  Payload montado pelo GoSystem (NbsGoService.WriteOffPayments) em 28/12/2026 para o lote fa5f41a3-8dae-476d-9112-1fb59481fa30
+  (contrato 882bec93-4899-4c19-8c1e-c4c416a47d22, fatura DI 20018240, parcela 1, cartao recorrente). Fonte: NbsIntegrationsHistories, registro 111327.
+
+  A primeira tentativa pela API falhou com "Falha de comunicacao com o NBS." (host sem resposta a tempo); esta request serve para reenviar a mesma baixa a mao.
+  A baixa e identificada por numeroFatura + tipoFatura + parcelas[].codParcelaExt.

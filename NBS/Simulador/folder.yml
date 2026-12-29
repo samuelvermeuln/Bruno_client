@@ -3,4 +3,15 @@ info:
   type: folder
   seq: 3
 request: {}
-docs: Simulador (somente Admin, Nbs:Go:SimulatorEnabled=true; não chama o NBS nem grava)
+docs: |-
+  Simulador do envio ao NBS Go (NbsSimulatorController, rotas /v1/NbsSimulator/...). Somente Admin e Nbs:Go:SimulatorEnabled = true (senão 404). Não chama o NBS, não grava nada e não simula respostas: devolve o que o GoSystem enviaria.
+
+  Variáveis usadas: {{baseUrl}}, {{token}} (GAB/Login), {{contractId}} (id do contrato ou da solicitação) e {{paymentId}}.
+
+  Formato de toda resposta
+  { "operacao": "<endpoint>", "carRequestId": "<guid>", "contractId": "<guid>", "chamadas": [ { "metodo": "POST|PUT", "endpoint": "go-drive/<rota>", "body": { ...corpo exato do envio... } } ], "avisos": [ "..." ] }
+  - chamadas: uma por requisição que seria enviada; vazio quando não há nada a enviar (veja avisos).
+  - body: exatamente o JSON que iria para o NBS.
+  - avisos: explica por que algo não saiu ou o que foi assumido.
+
+  Os exemplos de resposta em cada request são ilustrativos: ids, valores e datas reais vêm do contrato consultado. Para enviar de verdade, use a pasta "new - Go".
