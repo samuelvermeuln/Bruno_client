@@ -1,0 +1,28 @@
+info:
+  name: NBS-SyncCanceledPaymentsWriteOffs
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{jobUrl}}/v1/Nbs/SyncCanceledPaymentsWriteOffs"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  NBS-SyncCanceledPaymentsWriteOffs - exclui no NBS Go as baixas de pagamentos estornados/cancelados (TrackingSyncNbs CancelWriteOffPayment).
+
+  Endpoint do NBS Go chamado
+  - go-drive/exclui-baixa: lista de baixas a excluir (campo lancamento), resposta por item em data[] com idEvento.
+
+  Não aceita lotId: processa todas as exclusões pendentes.
+
+  Resposta
+  200: ["Success!", ...]
+  400: mensagens de erro do NBS.

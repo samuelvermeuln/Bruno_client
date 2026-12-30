@@ -1,0 +1,28 @@
+info:
+  name: NBS-ContractInstallmentsNbsSync
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{jobUrl}}/v1/TrackingSyncNbs/ContractInstallmentsNbsSync"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  NBS-ContractInstallmentsNbsSync - envia ao NBS Go a alteração dos vencimentos das parcelas do contrato (TrackingSyncNbs CarRequestInstallments).
+
+  Endpoint do NBS Go chamado
+  - go-drive/alteracao-contrato-titulo: com parcelasAlt (parcela, nova data de vencimento) quando o dia ou a data da recorrência muda. Troca de veículo (chassi/ncm/descricaoVeic) também usa esta rota.
+
+  Não aceita lotId: processa todos os contratos com alteração pendente.
+
+  Resposta
+  200: ["Success!", ...]
+  400: mensagens de erro do NBS.

@@ -2,22 +2,27 @@ info:
   name: POST webhook
   type: http
   seq: 2
+
 http:
   method: POST
-  url: '{{baseUrl}}/v1/Nbs/webhook'
+  url: http://10.30.20.25:5010/v1/Nbs/webhook
   headers:
-  - name: Token
-    value: '{{webhookToken}}'
+    - name: Token
+      value: a74bc7f150e8bf29fec4eba68dd32f401512726b06d61485a1ae94f120893aea
   body:
     type: multipart-form
     data:
-    - name: file
-      type: file
-      value: []
+      - name: file
+        type: file
+        value:
+          - C:\Users\samuelv\Downloads\sample (1).pdf
+        contentType: application/pdf
+
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
   forwardAuthorizationHeader: true
+
 docs: POST webhook (header Token = Nbs:TokenWebhook; form-data com o arquivo)

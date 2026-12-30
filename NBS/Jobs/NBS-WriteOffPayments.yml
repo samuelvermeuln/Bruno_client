@@ -1,0 +1,36 @@
+info:
+  name: NBS-WriteOffPayments
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{jobUrl}}/v1/Nbs/WriteOffPayments"
+  params:
+    - name: lotId
+      value: "{{lotId}}"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  NBS-WriteOffPayments - dá baixa no NBS Go dos pagamentos já pagos e ainda não baixados.
+
+  Endpoint do NBS Go chamado
+  - go-drive/baixa-recorrencia: uma chamada por baixa (assinatura, avulso, avulso com juros/desconto, lote composto, título e vários títulos). Parcelas com codParcelaExt, dataBaixa = data do recebimento.
+  O NBS confirma por parcela em data.parcelas[].saldo/statusNfse.
+
+  Regra do NBS: a dataBaixa não pode ser menor que a data de emissão da fatura (recusa com "Data baixa ... nao pode ser menor que a data de emissao da fatura").
+
+  Parâmetro ?lotId= (opcional, desabilitado): EntityId do lote. Roda só esse lote. Sem ele, baixa todos os pendentes.
+
+  Resposta
+  200: ["Success!", ...]
+  400: mensagens de erro do NBS.

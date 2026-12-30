@@ -1,0 +1,29 @@
+info:
+  name: Jobs
+  type: folder
+  seq: 6
+
+request:
+  auth:
+    type: bearer
+    token: "{{token}}"
+  variables:
+    - name: jobUrl
+      value: http://localhost:5080
+    - name: lotId
+      value: 00000000-0000-0000-0000-000000000000
+
+docs: |-
+  Jobs do projeto godrive-job que chamam o NBS Go (go-drive/*). Rota: {{jobUrl}}/v1/<Controller>/<Job>, POST, sem corpo.
+
+  Variáveis da pasta
+  - jobUrl: URL do job (local: http://localhost:5080). Troque para o host do job no hmg/qas.
+  - lotId: id do lote (EntityId) para rodar o job só nele (parâmetro ?lotId=, desabilitado por padrão nas requests).
+
+  Autenticação: Bearer {{token}} (faça o Login em GAB/Login). O token precisa do perfil Jobs.
+
+  Retorno: 200 com a lista de mensagens contendo "Success!"; senão 400 com as mensagens de erro.
+
+  ATENÇÃO: sem lotId o job processa TODOS os pendentes do ambiente. Para testar, ative ?lotId= nas requests que têm o parâmetro.
+  Cada resposta do NBS Go (HTTP 200) fica gravada em NbsIntegrationsHistories; o log do job mostra "[NBS-GO] response =>>".
+  Os jobs só chamam o NBS Go com Nbs:Go:Enabled=true no appsettings do job (sem isso usam o NBS legado).

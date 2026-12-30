@@ -1,0 +1,35 @@
+info:
+  name: NBS-PaymentLotNbsSync
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{jobUrl}}/v1/TrackingSyncNbs/PaymentLotNbsSync"
+  params:
+    - name: lotId
+      value: "{{lotId}}"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  NBS-PaymentLotNbsSync - cria no NBS Go os lotes de pagamento pendentes (TrackingSyncNbs PaymentLot).
+
+  Endpoints do NBS Go chamados, conforme a origem do lote
+  - go-drive/criacao-contrato: contrato (assinatura) e eventos da série DI: Diária Excedente (DI), Km Excedente (KM), Prorrogação (AD) e Multa Rescisória (MR).
+  - go-drive/criacao-titulo: títulos não tributáveis (infrações, cobranças avulsas e demais tipos).
+  O NBS devolve o número da fatura (numeroFatura/tipoFatura), idEvento e as faturas por parcela; o job grava em Source.SourceNumber/SourceNumberType e em NbsInvoiceInstallments.
+
+  Parâmetro ?lotId= (opcional, desabilitado): EntityId do lote. Roda só esse lote. Sem ele, processa todos os pendentes.
+
+  Resposta
+  200: ["Success!", ...]
+  400: mensagens de erro do NBS (ex.: contrato não encontrado, dados do veículo faltando).

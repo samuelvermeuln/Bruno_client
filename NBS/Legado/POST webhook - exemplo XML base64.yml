@@ -1,0 +1,53 @@
+info:
+  name: POST webhook - exemplo XML base64
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://10.30.20.25:5010/v1/Nbs/webhook
+  headers:
+    - name: Token
+      value: a74bc7f150e8bf29fec4eba68dd32f401512726b06d61485a1ae94f120893aea
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "numeroContrato": 20018248,
+        "serie": "DI",
+        "codParcelaExt": "381cd00b-501f-4477-807b-2210839cb214",
+        "descricaoTitulo": "Diária Excedente",
+        "valor": "200,00",
+        "dataEmissao": "29/12/2026",
+        "arquivo": {
+          "nome": "NFSe_20018248_381cd00b-501f-4477-807b-2210839cb214.xml",
+          "contentType": "application/xml",
+          "conteudoBase64": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPE5GU2UgdmVyc2FvPSIxLjAwIj4KICA8aW5mTkZTZSBJZD0iTkZTMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAiPgogICAgPG51bWVyb05mc2U+MTAwMTwvbnVtZXJvTmZzZT4KICAgIDxkYXRhRW1pc3Nhbz4yMDI2LTEyLTI5PC9kYXRhRW1pc3Nhbz4KICAgIDxwcmVzdGFkb3I+CiAgICAgIDxjbnBqPjAwMDAwMDAwMDAwMTkxPC9jbnBqPgogICAgICA8cmF6YW9Tb2NpYWw+TE9DQURPUkEgRVhFTVBMTyBMVERBPC9yYXphb1NvY2lhbD4KICAgIDwvcHJlc3RhZG9yPgogICAgPHRvbWFkb3I+CiAgICAgIDxjcGY+MDAwMDAwMDAwMDA8L2NwZj4KICAgICAgPG5vbWU+Q0xJRU5URSBERSBURVNURTwvbm9tZT4KICAgIDwvdG9tYWRvcj4KICAgIDxzZXJ2aWNvPgogICAgICA8ZGVzY3JpY2FvPkxvY2FjYW8gZGUgdmVpY3VsbyAtIENvbnRyYXRvIDIwMDE4MjQ4L0RJIC0gUGFyY2VsYSAxPC9kZXNjcmljYW8+CiAgICAgIDx2YWxvclNlcnZpY28+MjAwLjAwPC92YWxvclNlcnZpY28+CiAgICA8L3NlcnZpY28+CiAgICA8cmVmZXJlbmNpYT4KICAgICAgPG51bWVyb0NvbnRyYXRvPjIwMDE4MjQ4PC9udW1lcm9Db250cmF0bz4KICAgICAgPHNlcmllQ29udHJhdG8+REk8L3NlcmllQ29udHJhdG8+CiAgICAgIDxjb2RQYXJjZWxhRXh0PjM4MWNkMDBiLTUwMWYtNDQ3Ny04MDdiLTIyMTA4MzljYjIxNDwvY29kUGFyY2VsYUV4dD4KICAgIDwvcmVmZXJlbmNpYT4KICA8L2luZk5GU2U+CjwvTkZTZT4="
+        }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  EXEMPLO de envio do XML da NFS-e ao GoSystem, com o arquivo em base64 dentro de um JSON.
+
+  Header Token = Nbs:TokenWebhook ({{webhookToken}}).
+
+  Campos
+  - numeroContrato / serie: contrato no NBS (aqui 20018248 / DI, o da Diária Excedente de teste).
+  - codParcelaExt: o codParcelaExt enviado na criação do contrato (id da transação no GoSystem). Liga a nota à parcela.
+  - descricaoTitulo, valor, dataEmissao: dados da nota (o e-mail ao cliente sai só com o PDF).
+  - arquivo.nome: nome do arquivo (extensão .xml).
+  - arquivo.contentType: application/xml.
+  - arquivo.conteudoBase64: o XML em UTF-8 em base64 (sem quebras de linha). Este exemplo é um XML de NFS-e fictício e simplificado (794 bytes), só para mostrar o formato; o XML real do Ambiente Nacional tem outra estrutura.
+
+  ATENÇÃO: hoje o webhook, com Content-Type application/json, só VALIDA o JSON e responde 200 true; não lê o base64 nem grava nada. Quem grava é o caminho multipart/form-data (campo "file" + numeroContrato, serie, codParcelaExt, ...). Este request mostra o formato proposto para o NBS enviar em base64; para valer, o GoSystem precisa tratar o JSON (decodificar arquivo.conteudoBase64 e chamar o mesmo fluxo do multipart).
+
+  Para conferir o conteúdo: decodificar conteudoBase64 e abrir como .xml.

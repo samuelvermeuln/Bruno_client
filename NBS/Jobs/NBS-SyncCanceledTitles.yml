@@ -1,0 +1,37 @@
+info:
+  name: NBS-SyncCanceledTitles
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{jobUrl}}/v1/Nbs/SyncCanceledTitles"
+  params:
+    - name: lotId
+      value: "{{lotId}}"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  NBS-SyncCanceledTitles - cancela no NBS Go as cobranças canceladas no GoSystem (registros TrackingSyncNbs CancelTitleFromGoDrive ainda não sincronizados e com menos de 5 tentativas).
+
+  Endpoints do NBS Go chamados
+  - go-drive/cancela-titulo: título legado (parcela 1 da fatura) e parcelas de evento (criacao-contrato KM/DI/MR/AD) sem NFS-e autorizada. Resposta por item em data[].
+  - go-drive/estorno: parcela de evento com NFS-e autorizada (NbsInvoiceInstallments.NfseStatus = OK). O resultado final do estorno é assíncrono (retorno ESTORNO); no job só se registra idEvento/etapa. Estorno recusado (ex.: fora do mês de emissão da nota) não segue para o cancela-titulo, soma TryCount e grava o motivo no histórico do contrato.
+
+  Registro sem fatura completa (sem número, série ou data de emissão) recebe TryCount = 30 e deixa de ser tentado.
+  Aceito pelo NBS: o registro vira IsSync e, se houver cobrança avulsa, entra no histórico do contrato ("Cobrança avulsa cancelada").
+
+  Parâmetro ?lotId= (opcional, desabilitado): EntityId do lote. Roda só esse lote; se não houver cancelamento pendente dele, responde 200 com a mensagem explicando. Sem ele, processa todos os pendentes.
+
+  Resposta
+  200: ["Success!", ...]
+  400: mensagens de erro do NBS.

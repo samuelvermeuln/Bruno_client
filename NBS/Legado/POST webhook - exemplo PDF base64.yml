@@ -1,0 +1,53 @@
+info:
+  name: POST webhook - exemplo PDF base64
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://10.30.20.25:5010/v1/Nbs/webhook
+  headers:
+    - name: Token
+      value: a74bc7f150e8bf29fec4eba68dd32f401512726b06d61485a1ae94f120893aea
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "numeroContrato": 20018248,
+        "serie": "DI",
+        "codParcelaExt": "381cd00b-501f-4477-807b-2210839cb214",
+        "descricaoTitulo": "Diária Excedente",
+        "valor": "200,00",
+        "dataEmissao": "29/12/2026",
+        "arquivo": {
+          "nome": "NFSe_20018248_381cd00b-501f-4477-807b-2210839cb214.pdf",
+          "contentType": "application/pdf",
+          "conteudoBase64": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUgODQyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4gPj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCAyMTAgPj4Kc3RyZWFtCkJUIC9GMSAxOCBUZiA3MiA3NjAgVGQgKE5GUy1lIC0gRVhFTVBMTykgVGogMCAtMjggVGQgL0YxIDEyIFRmIChDb250cmF0byAyMDAxODI0OCAvIERJIC0gUGFyY2VsYSAxKSBUaiAwIC0yMCBUZCAoVmFsb3I6IFIkIDIwMCwwMCAtIEVtaXNzYW86IDIwMjYtMTItMjkpIFRqIDAgLTIwIFRkIChEb2N1bWVudG8gZmljdGljaW8sIGFwZW5hcyBwYXJhIHRlc3RlKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAwMDUwMiAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjU3MgolJUVPRgo="
+        }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  EXEMPLO de envio do PDF da NFS-e ao GoSystem, com o arquivo em base64 dentro de um JSON.
+
+  Header Token = Nbs:TokenWebhook ({{webhookToken}}).
+
+  Campos
+  - numeroContrato / serie: contrato no NBS (aqui 20018248 / DI, o da Diária Excedente de teste).
+  - codParcelaExt: o codParcelaExt enviado na criação do contrato (id da transação no GoSystem). Liga a nota à parcela.
+  - descricaoTitulo, valor, dataEmissao: usados no e-mail enviado ao cliente com o PDF.
+  - arquivo.nome: nome do arquivo (extensão .pdf).
+  - arquivo.contentType: application/pdf.
+  - arquivo.conteudoBase64: o PDF em base64 (sem quebras de linha). Este exemplo é um PDF mínimo e fictício de 1 página (755 bytes).
+
+  ATENÇÃO: hoje o webhook, com Content-Type application/json, só VALIDA o JSON e responde 200 true; não lê o base64 nem grava nada. Quem grava e envia o e-mail é o caminho multipart/form-data (campo "file" + os campos numeroContrato, serie, codParcelaExt, descricaoTitulo, valor, dataEmissao). Este request mostra o formato proposto para o NBS enviar em base64; para valer, o GoSystem precisa tratar o JSON (decodificar arquivo.conteudoBase64 e chamar o mesmo fluxo do multipart).
+
+  Para conferir o conteúdo: decodificar conteudoBase64 e salvar como .pdf (abre no leitor de PDF).
